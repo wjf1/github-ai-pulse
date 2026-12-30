@@ -2,7 +2,7 @@ name: Daily GitHub AI & Antigravity Pulse Sync
 
 on:
   schedule:
-    # 每日 UTC 00:00 (北京时间早上 08:00) 自动采集最新 GitHub AI 热点并评估 Antigravity 适配度
+    # 每日 UTC 00:00 (北京时间早上 08:00) 自动采集最新 GitHub AI 热点并发布线上更新
     - cron: '0 0 * * *'
   workflow_dispatch:
 
@@ -11,9 +11,16 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: 'pages'
+  cancel-in-progress: false
+
 jobs:
-  sync-and-build:
+  sync-and-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -34,10 +41,10 @@ jobs:
           GEMINI_MODEL: gemini-2.5-flash
         run: npm run sync:daily
 
-      - name: Build static website (Next.js SSG Export)
+      - name: Build root static export (for Cloud Run Starter Tier)
         run: npm run build
 
-      - name: Commit daily snapshot archive and static build
+      - name: Commit daily snapshot archive and Cloud Run static build
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -46,3 +53,20 @@ jobs:
             git commit -m "chore(data): update daily AI & Antigravity pulse snapshot [skip ci]"
             git push
           fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Build static export for GitHub Pages
+        env:
+          NEXT_PUBLIC_BASE_PATH: /github-ai-pulse
+        run: npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./out
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
