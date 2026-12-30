@@ -1,0 +1,281 @@
+{
+  "walidboulanouar/freefall": {
+    "category": "multimodal",
+    "oneLineSummaryZh": "OpenAI Skydive 头号开源替代品：支持任意大模型驱动的 macOS 实时语音+屏幕点击智能体",
+    "painPointSolvedZh": "打破闭源桌面语音控制 Agent 的模型绑定限制，让开发者可用任意云端或本地模型通过语音直接操控屏幕 UI。",
+    "architectureSummaryZh": "基于 Python 构建低延迟音频流识别与 macOS 辅助功能树（Accessibility API）融合管线，同时暴露标准 MCP 工具供外部编码智能体协同调用。",
+    "highlightsZh": [
+      "单日狂揽 +3,060 Stars（总计 4.7w+ Stars），登顶今日 GitHub AI 热度榜首",
+      "支持 Claude、Gemini、OpenAI 与本地 Ollama 模型无缝切换，做到「边说边点」",
+      "内置 MCP 桥接层，可作为桌面视觉与 UI 执行器接入 Agent 工作流"
+    ],
+    "limitationsOrNotesZh": "依赖 macOS 原生屏幕捕获与辅助功能权限，Windows 与 Linux 用户建议选择跨平台的 DeskDive。",
+    "targetUsersZh": "macOS 平台效率极客、多模态桌面 Agent 研究者与无障碍交互开发者",
+    "whyInstall": "在 macOS 上可为 Antigravity 赋予本地桌面 GUI 视觉感知与点击操控能力，实现跨原生应用的自动化测试与联调。",
+    "configSnippet": "{\n  \"mcpServers\": {\n    \"freefall-mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"freefall\",\n        \"--mcp\"\n      ]\n    }\n  }\n}"
+  },
+  "wrong-nebula/sculta": {
+    "category": "mcp_tooling",
+    "oneLineSummaryZh": "专为 AI 智能体打造的 1.2MB 纯 Rust 3D 几何建模引擎，内置 CLI 与原生 MCP Server",
+    "painPointSolvedZh": "解决传统无头 Blender 体积庞大（数百 MB）、启动慢且脚本 API 易导致大模型几何幻觉的工程痛点。",
+    "architectureSummaryZh": "采用纯 Rust 从零实现参数化 B-rep 边界表示几何内核，编译体积仅 1.2MB，原生支持导出 glTF/3MF/STEP 并内置 stdio MCP 协议服务端。",
+    "highlightsZh": [
+      "零外部重型依赖，毫秒级冷启动，专为 LLM/Agent 参数化建模指令设计",
+      "原生内置 MCP Server 与确定性几何布尔运算反馈，大幅提升 AI 3D 建模准确率",
+      "直接输出工业与 3D 打印标准格式（3MF / glTF / OBJ），跨 Win/Mac/Linux 全平台运行"
+    ],
+    "targetUsersZh": "3D 打印与 CAD 自动化开发者、游戏资产生成工程师、具身智能仿真开发者",
+    "whyInstall": "让 Antigravity 无需安装庞大的 Blender 即可直接在对话中完成精确 3D 参数化建模、网格校验与 glTF/3MF 资产导出。",
+    "configSnippet": "{\n  \"mcpServers\": {\n    \"sculta-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"sculta-3d\",\n        \"mcp\"\n      ]\n    }\n  }\n}"
+  },
+  "yetone/alma": {
+    "category": "agent",
+    "oneLineSummaryZh": "全平台 AI Agent 运行底座与图形化调度客户端，支持桌面与移动端统一编排多智能体",
+    "painPointSolvedZh": "解决开发者在本地终端运行的多个编码智能体缺乏跨设备可视化监控、远程接管与状态同步的痛点。",
+    "architectureSummaryZh": "后端基于 Go 构建高性能 Agent Harness 守护进程，支持 MCP 工具挂载与会话流式持久化，并提供覆盖桌面与移动端的统一客户端。",
+    "highlightsZh": [
+      "上线不足一周斩获 8,100+ Stars，单日新增 +1,370 ★ 的现象级黑马项目",
+      "横跨 Windows、macOS、Linux、iOS 与 Android 五端实时同步 Agent 执行状态",
+      "仓库内置 AGENTS.md 规范与标准工具扩展接口，便于与现有研发工具链打通"
+    ],
+    "targetUsersZh": "同时并行驱动多个编程 Agent 的重度 AI 开发者与远程研发团队",
+    "whyInstall": "仓库沉淀了清晰的多端 Agent 协同规范与守护进程接口，适合封装为辅助技能配合 Antigravity 管理长周期后台任务。"
+  },
+  "context-dot-dev/blood-browser": {
+    "category": "mcp_tooling",
+    "oneLineSummaryZh": "单文件超轻量无头浏览器引擎：集 HTML 转 Markdown、截图、Playwright 兼容与 MCP Server 于一体",
+    "painPointSolvedZh": "消除传统 Chromium 无头浏览器动辄数百 MB 内存开销与复杂驱动配置，让 AI 智能体极速完成网页抓取与交互。",
+    "architectureSummaryZh": "统一封装 CDP 协议、DOM 清洗转 Markdown 管线以及标准 MCP 工具集（导航、点击、截图、提取），单命令即可作为 stdio MCP 服务启动。",
+    "highlightsZh": [
+      "单文件极简分发，5 天突破 5,200+ Stars（今日新增 +1,146 ★）",
+      "原生将复杂动态网页净化为高信噪比 Markdown，大幅节省大模型上下文 Token",
+      "同时兼容 Playwright/Puppeteer 调用习惯与开箱即用的 MCP Server 模式"
+    ],
+    "targetUsersZh": "构建联网调研 Agent、自动化测试与实时文档抓取工作流的全栈开发者",
+    "whyInstall": "接入 Antigravity 后可作为极速网页转 Markdown 与自动化截图 MCP 工具，抓取动态技术文档时比传统爬虫更省 Token。",
+    "configSnippet": "{\n  \"mcpServers\": {\n    \"blood-browser-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"blood-browser\",\n        \"--mcp\"\n      ]\n    }\n  }\n}"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "category": "coding_ai",
+    "oneLineSummaryZh": "支持将 Antigravity、Claude Code、Codex 等主力编程 Agent 装进口袋远程协同的跨端工作台",
+    "painPointSolvedZh": "解决开发者离开电脑工位后无法随时查看本地编程 Agent 进度、审批关键操作或远程下发修复指令的痛点。",
+    "architectureSummaryZh": "基于 Dart/Flutter 打造跨平台移动端与桌面桥接器，仓库原生采用 Antigravity 标准的 .agents/skills/*/SKILL.md 组织代码审计、Bug 排查与动效技能。",
+    "highlightsZh": [
+      "累计 8.5w+ Stars，原生支持 Antigravity 等主流 Coding Agent 远程会话连接",
+      "仓库内直接内置 `.agents/skills/audit/SKILL.md`、`bug/SKILL.md` 等高质量实战技能包",
+      "端到端加密隧道直连个人开发机，无需将代码托管至第三方中转服务器"
+    ],
+    "targetUsersZh": "希望随时随地掌控本地 Antigravity 编码进度与复用高阶 Flutter/审计技能的开发者",
+    "whyInstall": "仓库原生包含符合 Antigravity `.agents/skills/` 规范的代码审计（audit）、缺陷定位（bug）与 UI 动效技能，零转换成本直装即用！"
+  },
+  "51bodila/all-uncensored-ai": {
+    "category": "llm_finetune",
+    "oneLineSummaryZh": "一键硬件探测与本地私有开源大模型（Ollama / GGUF）自动选型、量化调优命令行工具",
+    "painPointSolvedZh": "解决普通开发者面对海量 GGUF 量化版本时不知如何匹配本机显存/内存以及手动调优推理参数繁琐的问题。",
+    "architectureSummaryZh": "基于 Python 自动采集本机 GPU 显存、CPU 指令集与内存带宽，匹配最优量化位宽模型并自动完成 Ollama 拉取与上下文参数调优。",
+    "highlightsZh": [
+      "一条命令自动完成本机算力体检、最优开源模型推荐与离线部署",
+      "全程本地离线运行，保障敏感代码与私有数据零外泄",
+      "仓库内置 AGENTS.md 与 GEMINI.md 规范文档，方便 AI 助手直接调用管理本地模型"
+    ],
+    "targetUsersZh": "需要在本地笔记本或工作站快速搭建离线开源大模型推理环境的开发者",
+    "whyInstall": "仓库自带 GEMINI.md 与 AGENTS.md 操作指南，封装为技能后可让 Antigravity 根据本机硬件自动为你管理和调优本地 Ollama 模型。"
+  },
+  "lymvista/DeskDive": {
+    "category": "mcp_tooling",
+    "oneLineSummaryZh": "体积不足 25MB 的原生 Rust 跨平台桌面操控 MCP Server：小于 6ms 极速截屏，支持 Win/Mac/Linux",
+    "painPointSolvedZh": "填补 Windows 与 Linux 平台缺乏高性能、低延迟开源桌面 Computer-Use MCP 服务的空白。",
+    "architectureSummaryZh": "采用纯 Rust 调用各操作系统底层图形帧缓冲接口实现 <6ms 屏幕捕获，通过标准 stdio MCP 协议向编程智能体暴露屏幕视觉与键鼠动作，并支持人工随时一键接管。",
+    "highlightsZh": [
+      "安装包仅 <=25 MiB，跨 Windows、macOS、Linux 三大桌面系统原生高速运行",
+      "<6ms 帧捕获延迟配合即时人工接管热键（Instant Takeover），兼顾效率与安全可控",
+      "专为 Coding Agent 桌面 GUI 联调优化，不绑定任何特定视觉大模型"
+    ],
+    "targetUsersZh": "开发桌面客户端（Electron/Qt/WinUI/Tauri）并希望用 Antigravity 自动完成桌面 UI 验证的工程师",
+    "whyInstall": "Windows PowerShell 下极佳的桌面 GUI 自动化 MCP 插件，让 Antigravity 不仅能验证 Web 页面，还能截屏并协助调试本地桌面应用程序！",
+    "configSnippet": "{\n  \"mcpServers\": {\n    \"deskdive-mcp\": {\n      \"command\": \"deskdive\",\n      \"args\": [\n        \"mcp\"\n      ]\n    }\n  }\n}"
+  },
+  "LiteLoaderCC/LiteloaderCC": {
+    "category": "coding_ai",
+    "oneLineSummaryZh": "面向桌面 AI 编程客户端的轻量级插件扩展与网络调试钩子框架",
+    "painPointSolvedZh": "解决桌面端编码工具自定义主题、请求可观测性与本地脚本钩子扩展不便的问题。",
+    "architectureSummaryZh": "基于 JavaScript 模块化注入与插件生命周期管理机制，提供低侵入的客户端扩展加载器。",
+    "highlightsZh": [
+      "一周内快速收获 3,200+ Stars，社区插件生态活跃",
+      "极简插件清单结构，支持热加载自定义脚本与界面增强模块",
+      "跨 Windows 与 macOS 桌面环境开箱可用"
+    ],
+    "targetUsersZh": "热衷折腾 AI 编程客户端插件机制与前端逆向定制的开发者",
+    "whyInstall": "其包含的自动化排障与脚本工作流思路可提取转化为 Antigravity 规则或技能参考。"
+  },
+  "Bndrwe/bob": {
+    "category": "mcp_tooling",
+    "oneLineSummaryZh": "零外部依赖的单文件 Python 3D 建模、布光与光线追踪渲染引擎（专为 AI Agent 设计）",
+    "painPointSolvedZh": "让大模型仅凭单个轻量 Python 文件即可完成从三维几何构建、材质布光到高清渲染出图的完整闭环。",
+    "architectureSummaryZh": "用纯 Python 浓缩场景图描述、软光栅/路径追踪渲染与 Agent 友好的声明式 API，无任何 C++ 编译依赖即可生成渲染图像。",
+    "highlightsZh": [
+      "真正零第三方重依赖、单文件即拷即用，跨平台兼容性极强",
+      "内置针对 LLM 空间推理优化的坐标系与语义化灯光预设，减少视觉穿模",
+      "支持以 MCP 工具或命令行脚本形态直接嵌入 Agent 创意生成流水线"
+    ],
+    "targetUsersZh": "希望用 AI 快速生成产品示意图、几何可视化与科学配图的开发者",
+    "whyInstall": "体积轻巧且兼容 Windows Python 环境，装入 Antigravity 后可随时在本地生成干净的 3D 架构示意与几何渲染图。",
+    "configSnippet": "{\n  \"mcpServers\": {\n    \"bob-3d-mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"--from\",\n        \"git+https://github.com/Bndrwe/bob\",\n        \"bob-mcp\"\n      ]\n    }\n  }\n}"
+  },
+  "future-agi/omega": {
+    "category": "agent",
+    "oneLineSummaryZh": "面向长周期自主演进智能体团队（Autonomous Agent Teams）的新一代开源编排框架",
+    "painPointSolvedZh": "解决多智能体在长时运行任务中容易出现目标漂移、上下文爆炸以及缺乏执行后自我反思优化机制的难题。",
+    "architectureSummaryZh": "基于 TypeScript 构建事件驱动的多 Agent 协作运行时，支持长短期分层记忆、工具执行轨迹自评估以及标准 MCP 服务生态双向接入。",
+    "highlightsZh": [
+      "Apache-2.0 宽松商用协议，20 天内突破 7,900+ Stars",
+      "内置执行轨迹评估与提示词自演进（Self-Improving）闭环",
+      "原生兼容 MCP 协议与主流编码 Agent 插件清单，既能调外部工具也能被编码助手调用"
+    ],
+    "targetUsersZh": "构建企业级长周期自动化智能体团队、后台值守流水线的 AI 应用架构师",
+    "whyInstall": "可作为 MCP 服务或开发技能引入 Antigravity，辅助快速脚手架搭建具备自评估能力的多智能体后端服务。",
+    "configSnippet": "{\n  \"mcpServers\": {\n    \"omega-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@future-agi/omega\",\n        \"mcp\"\n      ]\n    }\n  }\n}"
+  },
+  "PycKamil/skyfall": {
+    "category": "multimodal",
+    "oneLineSummaryZh": "基于端侧 Gemma 与 Apple Core AI 驱动的纯本地离线 macOS 屏幕理解智能体",
+    "painPointSolvedZh": "彻底消除云端屏幕智能体将用户桌面隐私画面上传至外部服务器的数据合规与隐私顾虑。",
+    "architectureSummaryZh": "采用原生 Swift 与 Apple Silicon 统一内存加速（LiteRT-LM），在端侧实时解析屏幕视觉上下文并生成下一步操作建议。",
+    "highlightsZh": [
+      "100% 本地推理零云端数据传输，充分释放 Apple Silicon NPU/GPU 潜能",
+      "采用主动建议确认交互模式，避免屏幕智能体误触高风险系统操作",
+      "MIT 开源协议，代码精炼适合作为端侧多模态 VLM 落地参考范本"
+    ],
+    "limitationsOrNotesZh": "仅支持搭载 Apple Silicon (M1–M4) 芯片的 macOS 设备。",
+    "targetUsersZh": "注重数据隐私的 macOS 用户与 Apple Silicon 端侧多模态应用开发者"
+  },
+  "erkamyaman/rust-anything": {
+    "category": "coding_ai",
+    "oneLineSummaryZh": "渐进式多语言代码转 Rust 验证引擎：逐模块重构为 Rust 并与原程序实时等价性对拍校验",
+    "painPointSolvedZh": "解决利用 AI 将大型存量项目（TS/Python/Go/Java/C 等）迁移至 Rust 时「一次性重写必崩、行为不一致难排查」的核心痛点。",
+    "architectureSummaryZh": "通过构建模块级 FFI/HTTP 影子对拍沙盒与 `.mcp.json` 工具链，驱动 AI 编程智能体每次仅重写一个最小单元并自动运行输入输出差分验证。",
+    "highlightsZh": [
+      "支持 TypeScript、Python、Go、Java、C#、PowerShell 等 12+ 种源语言渐进迁移",
+      "每一步迁移均通过真实输入输出差分断言，杜绝大模型重写引入隐蔽逻辑回归",
+      "仓库原生提供 `.mcp.json` 与 Agent 技能清单，专为配合编程智能体协同设计"
+    ],
+    "targetUsersZh": "需要将性能瓶颈模块安全重构为 Rust 的后端架构师与基础设施工程师",
+    "whyInstall": "仓库原生自带 `.mcp.json` 与代码迁移验证工作流，装入 Antigravity 后可化身「带自动化对拍校验的 Rust 重构专家」！",
+    "configSnippet": "{\n  \"mcpServers\": {\n    \"rust-anything-mcp\": {\n      \"command\": \"rust-anything\",\n      \"args\": [\n        \"mcp\"\n      ]\n    }\n  }\n}"
+  },
+  "l0ng-ai/openidea": {
+    "category": "coding_ai",
+    "oneLineSummaryZh": "基于 Rust 打造的多智能体并行开发开源 IDE，内置 60+ 语言智能分析、数据库与 HTTP 客户端",
+    "painPointSolvedZh": "解决传统编辑器在同时并行运行多个 Coding Agent 时容易发生工作区文件冲突、缺乏隔离沙盒与统一验证视图的痛点。",
+    "architectureSummaryZh": "底层采用高性能 Rust 核心配合 TypeScript 扩展层，内置 Git Worktree 级多 Agent 并行工作区，并在仓库 `.agents/skills/` 中沉淀了标准化的 PR 审查与自动验证 `SKILL.md`。",
+    "highlightsZh": [
+      "支持 macOS、Windows、Linux 三端原生运行，内置 DAP 调试器、数据库与接口调试面板",
+      "原生采用 `.agents/skills/pr/SKILL.md` 与 `verify/SKILL.md` 标准渐进式技能目录",
+      "超过 1.8w+ Stars，Apache-2.0 开源协议，工程架构规范度极高"
+    ],
+    "targetUsersZh": "追求极致响应速度与多 Agent 并行工程验证流的专业软件工程师",
+    "whyInstall": "仓库内 `.agents/skills/pr/SKILL.md` 与 `verify/SKILL.md` 均严格遵循 Antigravity 渐进加载技能格式，提取封装后可大幅提升 PR 自检与构建验证质量！"
+  },
+  "SirilLM/siri-llm": {
+    "category": "multimodal",
+    "oneLineSummaryZh": "自定义大模型接入 Siri 快捷桥接方案：将语音问答与生图后端无缝替换为自有大模型服务",
+    "painPointSolvedZh": "解决原生语音助手回答机械、无法连接开发者私有知识库或国内高性价比大模型 API 的痛点。",
+    "architectureSummaryZh": "通过轻量 JavaScript 服务端网关统一封装多厂商对话与文生图接口，配合系统级快捷指令实现低延迟语音唤醒调用。",
+    "highlightsZh": [
+      "部署简单，几分钟即可接入 DeepSeek、Gemini、OpenAI 或本地模型接口",
+      "同时打通语音多轮问答与语音触发 AI 绘图两条高频交互链路",
+      "MIT 开源且无客户端越狱门槛，适合个人极客定制专属语音助手"
+    ],
+    "targetUsersZh": "希望在苹果生态设备上定制私有大模型语音入口的个人开发者"
+  },
+  "microsoft/FreeHand": {
+    "category": "agent",
+    "oneLineSummaryZh": "微软开源的「苦涩的教训」极简 Agent Harness：仅保留单命令工具、200 词提示词与成本/上下文仪表盘",
+    "painPointSolvedZh": "印证强化学习之父《The Bitter Lesson》：繁琐僵化的预设工作流反而束缚前沿推理模型上限，提供零束缚、可精确度量成本与上下文的极简底座。",
+    "architectureSummaryZh": "基于 Python 构建极简沙盒执行环，剔除冗余提示词脚手架，赋予前沿大模型自主上下文裁剪权，并实时计量 Token、耗时与预算消耗。",
+    "highlightsZh": [
+      "微软官方开源（1.5w+ Stars），引发 AI Agent 架构界对「重工作流 vs 极简 Harness」深度探讨",
+      "内置精确的 Context / Cost / Time 实时度量衡与评测基准对比工具",
+      "仓库包含规范的 `AGENTS.md` 与 `pyproject.toml` CLI 入口，开箱可测"
+    ],
+    "targetUsersZh": "AI Agent 架构研究者、大模型能力评测工程师与极简主义工具构建者",
+    "whyInstall": "安装为 Antigravity 的 Agent CLI 辅助技能后，可用于对不同模型与极简沙盒策略进行标准化的成本与任务完成率基准测试。"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "category": "infra",
+    "oneLineSummaryZh": "基于 GDPR/CCPA 法规自动向数据经纪商批量发送个人隐私数据删除请求的 Python 自动化工具",
+    "painPointSolvedZh": "解决个人隐私信息被数百家商业数据经纪商抓取售卖、手动逐一提交退订与删除表单耗时费力的问题。",
+    "architectureSummaryZh": "基于 Python 构建结构化经纪商名录与合规法务请求模板引擎，支持命令行一键生成与追踪删除请求，并提供 MCP 接口供个人隐私助手调用。",
+    "highlightsZh": [
+      "覆盖主流海外商业数据经纪商退订通道，遵循 GDPR 与 CCPA 法定删除条款",
+      "全程在本地运行处理个人身份字段，不经过任何第三方云端服务器",
+      "支持通过 `uvx` 一键启动 CLI 或接入智能体自动化跟进邮件模板"
+    ],
+    "targetUsersZh": "关注个人数字隐私安全与数据合规自动化的开发者"
+  },
+  "PopostAI/popost": {
+    "category": "multimodal",
+    "oneLineSummaryZh": "面向 AI 智能体的开源短视频与图文二创引擎：支持 10+ 平台链接解析转可编辑工程，原生内置 plugin.json 与 SKILL",
+    "painPointSolvedZh": "解决自媒体与产品增长团队跨平台拆解爆款视频/图文排版、手工重制多尺寸轮播图与字幕工程耗时巨大的痛点。",
+    "architectureSummaryZh": "基于 TypeScript 构建链接结构化提取与 200+ 可编程视觉模板渲染引擎，仓库根目录直接提供标准 `plugin.json`、`AGENTS.md` 与 `skills/popost` 技能目录。",
+    "highlightsZh": [
+      "累计 1.3w+ Stars，支持将 YouTube / TikTok / Instagram 等链接一键还原为可编辑图层工程",
+      "仓库原生自带 `plugin.json` 与 `skills/popost/`，天生为 Coding Agent 驱动多模态创作设计",
+      "支持完全本地免费运行，保护品牌素材与未发布产品宣发资产"
+    ],
+    "targetUsersZh": "独立开发者（Indie Hackers）、产品宣发视频制作者与多模态创意自动化工程师",
+    "whyInstall": "仓库根目录直接包含原生 `plugin.json` 与 `skills/popost` 技能包！装入 Antigravity 后，在编辑器里一句话就能为你的开源项目自动生成产品宣发轮播图与演示视频工程！"
+  },
+  "wangzan101/Mika": {
+    "category": "multimodal",
+    "oneLineSummaryZh": "纯端侧运行的 Android 手机自主操作 AI 智能体，跨 App 与网页自动完成日常复杂任务",
+    "painPointSolvedZh": "解决手机端跨多个封闭 App 比价、填表、查单等高频重复操作无法通过传统 API 打通的痛点。",
+    "architectureSummaryZh": "基于 Kotlin、Jetpack Compose 与 Android 无障碍服务（AccessibilityService）提取界面语义树，结合视觉理解实现稳定的手机端多步任务执行。",
+    "highlightsZh": [
+      "1.2w+ Stars 开源 Android 端侧 Agent 标杆项目，无须 Root 权限即可运行",
+      "融合 UI 控件树结构与屏幕视觉双重定位，大幅降低复杂动态页面点击失误率",
+      "Apache-2.0 协议完整开源客户端代码，是学习移动端 GUI Agent 的优质范本"
+    ],
+    "targetUsersZh": "Android 移动端开发者、端侧 GUI Agent 研究人员与移动自动化测试工程师"
+  },
+  "mdiri-ai/SoduWork": {
+    "category": "agent",
+    "oneLineSummaryZh": "支持私有化自托管的团队级多智能体协作与跨 Harness 调度引擎",
+    "painPointSolvedZh": "解决企业研发团队内部各自使用不同 Agent 工具导致知识孤岛、任务状态不可见与权限审计缺失的难题。",
+    "architectureSummaryZh": "采用 JavaScript 全栈架构实现多 Harness 统一接入层、任务看板触发器与共享工具网关，支持通过 MCP 协议与个人开发终端双向联动。",
+    "highlightsZh": [
+      "突破 10,000+ Stars，支持 Docker 一键私有化部署，数据完全掌控在团队内网",
+      "打通任务分配、多 Agent 接力执行与人工 Code Review 审批节点",
+      "内置 `AGENTS.md` 协作约定，方便团队成员的本地智能体无缝对接团队工作流"
+    ],
+    "targetUsersZh": "需要落地团队级 AI 研发协同与私有化 Agent 治理的技术负责人与平台团队",
+    "whyInstall": "接入 Antigravity 后可将本地编码任务与团队自托管的 SoduWork 看板与共享知识上下文无缝同步。"
+  },
+  "qybaihe/bla": {
+    "category": "mcp_tooling",
+    "oneLineSummaryZh": "专门防御 AI 逆向工程智能体（REA）的开源蓝军加固 MCP Server 与 CLI 工具链",
+    "painPointSolvedZh": "随着 AI 逆向分析智能体崛起，传统前端包、Electron ASAR、Python 字节码与本地模型权重面临被 AI 秒级自动化还原的新型安全威胁。",
+    "architectureSummaryZh": "基于 TypeScript 实现针对大模型上下文窗口与反编译推理特征的对抗性混淆、符号诱饵注入与完整性校验管线，原生提供 `.mcp.json` 与 CLI。",
+    "highlightsZh": [
+      "覆盖 JS/TS、Electron ASAR、WASM、Python、原生二进制、SQLite 与 GGUF/Safetensors 保护",
+      "独创针对 LLM 逆向推理注意力的对抗结构设计，有效阻断自动化 AI 逆向流水线",
+      "原生内置 MCP Server（`bla-agents`），发布构建前可由编码 Agent 自动完成加固体检"
+    ],
+    "targetUsersZh": "桌面软件（Electron/Tauri）开发者、端侧 AI 模型分发团队与软件安全工程师",
+    "whyInstall": "通过 `npx -y bla-agents` 即可作为标准 MCP Server 接入 Antigravity，让你在打包发布桌面应用或前端制品前一键完成防 AI 逆向安全扫描与加固！",
+    "configSnippet": "{\n  \"mcpServers\": {\n    \"bla-security-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"bla-agents\"\n      ]\n    }\n  }\n}"
+  },
+  "vercel-labs/ui": {
+    "category": "coding_ai",
+    "oneLineSummaryZh": "Vercel Labs 出品的下一代 Agent 驱动 UI 行为原语库与交互设计技能规范",
+    "painPointSolvedZh": "解决 AI 编程智能体生成前端界面时交互细节生硬、无障碍访问（A11y）缺失以及复杂流式状态反馈不统一的痛点。",
+    "architectureSummaryZh": "由 Vercel 实验室构建无头交互行为原语（Behaviors）与配套 Agent `SKILL.md` 规范，让编程智能体以声明式组合方式生成高水准动态界面。",
+    "highlightsZh": [
+      "Vercel Labs 官方开源（9,300+ Stars），代表 Generative UI 与 Agent 前端工程前沿方向",
+      "跨框架兼容（React / Next.js / Angular / Web Components），内置键盘导航与屏幕阅读器无障碍支持",
+      "配套标准化 Agent 编码规则，显著提升大模型生成现代交互组件的审美与健壮性"
+    ],
+    "targetUsersZh": "前端架构师、Design System 维护者以及高频使用 Antigravity 构建 Web 界面的全栈工程师",
+    "whyInstall": "将其 UI 行为规范封装为 Antigravity 技能插件后，能让 Antigravity 在为你编写 React/Next.js 界面时自动遵循 Vercel 级交互细节与无障碍标准！"
+  }
+}

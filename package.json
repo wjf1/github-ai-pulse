@@ -1,0 +1,37 @@
+{
+  "name": "github-ai-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub AI 每日热点雷达与 Antigravity 值得安装项目推荐站",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node scripts/serve-static.mjs",
+    "preview": "node scripts/serve-static.mjs --port=3188",
+    "sync:daily": "tsx scripts/run-daily-pipeline.ts",
+    "rebuild:data": "tsx scripts/rebuild-snapshots.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "cheerio": "^1.2.0",
+    "lucide-react": "^1.97.0",
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.18",
+    "typescript": "^5.8.3"
+  }
+}

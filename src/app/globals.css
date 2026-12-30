@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-background: oklch(98.5% 0.004 264);
+  --color-foreground: oklch(16% 0.02 264);
+
+  --color-card: oklch(100% 0 0);
+  --color-card-foreground: oklch(16% 0.02 264);
+
+  --color-muted: oklch(95% 0.008 264);
+  --color-muted-foreground: oklch(46% 0.02 264);
+
+  --color-border: oklch(90% 0.01 264);
+  --color-primary: oklch(52% 0.19 258);
+  --color-primary-foreground: oklch(99% 0 0);
+
+  --color-agy: oklch(62% 0.18 195);
+  --color-agy-glow: oklch(68% 0.19 165);
+
+  --animate-fade-in: fade-in 0.22s ease-out;
+  --animate-slide-left: slide-left 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slide-left {
+    from {
+      transform: translateX(100%);
+      opacity: 0.4;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+}
+
+.dark {
+  color-scheme: dark;
+  --color-background: oklch(13% 0.018 265);
+  --color-foreground: oklch(96% 0.008 264);
+
+  --color-card: oklch(17% 0.022 265);
+  --color-card-foreground: oklch(96% 0.008 264);
+
+  --color-muted: oklch(21.5% 0.024 265);
+  --color-muted-foreground: oklch(68% 0.02 264);
+
+  --color-border: oklch(25.5% 0.024 265);
+  --color-primary: oklch(68% 0.17 250);
+  --color-primary-foreground: oklch(13% 0.02 265);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom subtle grid & glow accents */
+.bg-radar-grid {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(to right, rgba(120, 140, 180, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(120, 140, 180, 0.06) 1px, transparent 1px);
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(130, 145, 175, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(130, 145, 175, 0.45);
+}

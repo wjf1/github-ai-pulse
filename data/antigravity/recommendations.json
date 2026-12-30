@@ -1,0 +1,1348 @@
+[
+  {
+    "id": "ccch1mneyyy/dsh-Go",
+    "owner": "ccch1mneyyy",
+    "name": "dsh-Go",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "homepage": "https://go.chimneys.ai",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?v=4",
+    "stars": 85461,
+    "starsDelta24h": 1026,
+    "forks": 3534,
+    "openIssues": 2256,
+    "language": "Dart",
+    "license": "AGPL-3.0",
+    "createdAt": "2026-10-25T08:09:52Z",
+    "pushedAt": "2026-12-30T09:02:30Z",
+    "track": "trending_surge",
+    "category": "coding_ai",
+    "descriptionRaw": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "oneLineSummaryZh": "支持将 Antigravity、Claude Code、Codex 等主力编程 Agent 装进口袋远程协同的跨端工作台",
+    "painPointSolvedZh": "解决开发者离开电脑工位后无法随时查看本地编程 Agent 进度、审批关键操作或远程下发修复指令的痛点。",
+    "architectureSummaryZh": "基于 Dart/Flutter 打造跨平台移动端与桌面桥接器，仓库原生采用 Antigravity 标准的 .agents/skills/*/SKILL.md 组织代码审计、Bug 排查与动效技能。",
+    "highlightsZh": [
+      "累计 8.5w+ Stars，原生支持 Antigravity 等主流 Coding Agent 远程会话连接",
+      "仓库内直接内置 `.agents/skills/audit/SKILL.md`、`bug/SKILL.md` 等高质量实战技能包",
+      "端到端加密隧道直连个人开发机，无需将代码托管至第三方中转服务器"
+    ],
+    "targetUsersZh": "希望随时随地掌控本地 Antigravity 编码进度与复用高阶 Flutter/审计技能的开发者",
+    "tags": [
+      "ai-agent",
+      "android",
+      "android-app",
+      "coding-agent",
+      "Dart"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 99,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 20,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "native_plugin_skill",
+      "transportOrFormat": "skill_md",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "纯 Markdown / JSON 技能配置（零额外运行时依赖）"
+      ],
+      "pluginSlug": "dsh-go",
+      "whyInstall": "仓库原生包含符合 Antigravity `.agents/skills/` 规范的代码审计（audit）、缺陷定位（bug）与 UI 动效技能，零转换成本直装即用！",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/ccch1mneyyy/dsh-Go 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/dsh-go/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`dsh-go`](customization://dsh-go) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/ccch1mneyyy/dsh-Go，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/dsh-go/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "plugin.json",
+      "configSnippet": "{\n  \"name\": \"dsh-go\",\n  \"displayName\": \"dsh-Go\",\n  \"version\": \"1.0.0\",\n  \"description\": \"支持将 Antigravity、Claude Code、Codex 等主力编程 Agent 装进口袋远程协同的跨端工作台\",\n  \"repository\": \"https://github.com/ccch1mneyyy/dsh-Go\",\n  \"suggestedPrompts\": [\n    \"启用 dsh-Go 技能对当前项目进行专业检查与优化\",\n    \"按照 dsh-Go 的 SKILL.md 工作流执行任务\",\n    \"查看 dsh-Go 插件包含的核心工程规范\"\n  ]\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/dsh-go/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        ".agents/skills/audit",
+        ".agents/skills/audit/SKILL.md",
+        ".agents/skills/bug",
+        ".agents/skills/bug/SKILL.md",
+        ".agents/skills/flutter-motion",
+        ".agents/skills/flutter-motion/SKILL.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "vercel-labs/ui",
+    "owner": "vercel-labs",
+    "name": "ui",
+    "url": "https://github.com/vercel-labs/ui",
+    "homepage": "https://ui-sdk.dev",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/108547162?v=4",
+    "stars": 9361,
+    "starsDelta24h": 112,
+    "forks": 367,
+    "openIssues": 235,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "createdAt": "2026-10-26T17:39:27Z",
+    "pushedAt": "2026-12-29T08:53:25Z",
+    "track": "trending_surge",
+    "category": "coding_ai",
+    "descriptionRaw": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+    "oneLineSummaryZh": "Vercel Labs 出品的下一代 Agent 驱动 UI 行为原语库与交互设计技能规范",
+    "painPointSolvedZh": "解决 AI 编程智能体生成前端界面时交互细节生硬、无障碍访问（A11y）缺失以及复杂流式状态反馈不统一的痛点。",
+    "architectureSummaryZh": "由 Vercel 实验室构建无头交互行为原语（Behaviors）与配套 Agent `SKILL.md` 规范，让编程智能体以声明式组合方式生成高水准动态界面。",
+    "highlightsZh": [
+      "Vercel Labs 官方开源（9,300+ Stars），代表 Generative UI 与 Agent 前端工程前沿方向",
+      "跨框架兼容（React / Next.js / Angular / Web Components），内置键盘导航与屏幕阅读器无障碍支持",
+      "配套标准化 Agent 编码规则，显著提升大模型生成现代交互组件的审美与健壮性"
+    ],
+    "targetUsersZh": "前端架构师、Design System 维护者以及高频使用 Antigravity 构建 Web 界面的全栈工程师",
+    "tags": [
+      "accessibility",
+      "agent",
+      "agents",
+      "ai",
+      "TypeScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 99,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 20,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "native_plugin_skill",
+      "transportOrFormat": "skill_md",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "纯 Markdown / JSON 技能配置（零额外运行时依赖）"
+      ],
+      "pluginSlug": "ui",
+      "whyInstall": "将其 UI 行为规范封装为 Antigravity 技能插件后，能让 Antigravity 在为你编写 React/Next.js 界面时自动遵循 Vercel 级交互细节与无障碍标准！",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/vercel-labs/ui 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/ui/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`ui`](customization://ui) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/vercel-labs/ui，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/ui/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "plugin.json",
+      "configSnippet": "{\n  \"name\": \"ui\",\n  \"displayName\": \"ui\",\n  \"version\": \"1.0.0\",\n  \"description\": \"Vercel Labs 出品的下一代 Agent 驱动 UI 行为原语库与交互设计技能规范\",\n  \"repository\": \"https://github.com/vercel-labs/ui\",\n  \"suggestedPrompts\": [\n    \"启用 ui 技能对当前项目进行专业检查与优化\",\n    \"按照 ui 的 SKILL.md 工作流执行任务\",\n    \"查看 ui 插件包含的核心工程规范\"\n  ]\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/ui/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "AGENTS.md",
+        "CLAUDE.md",
+        "package.json"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "upstash/context7",
+    "owner": "upstash",
+    "name": "context7",
+    "url": "https://github.com/upstash/context7",
+    "homepage": "https://context7.com",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/74989412?v=4",
+    "stars": 41820,
+    "starsDelta24h": 940,
+    "forks": 2150,
+    "language": "TypeScript",
+    "license": "MIT",
+    "createdAt": "2025-03-20T10:00:00Z",
+    "pushedAt": "2026-12-29T08:15:00Z",
+    "track": "trending_surge",
+    "category": "rag",
+    "descriptionRaw": "Up-to-date code documentation for LLMs and AI code editors via Model Context Protocol (MCP).",
+    "oneLineSummaryZh": "专为 AI 编程助手打造的实时官方文档检索 MCP Server，彻底终结第三方库旧版 API 幻觉",
+    "painPointSolvedZh": "解决大模型预训练知识滞后导致在 Next.js 15、Tailwind v4 等新版框架上频繁编造废弃 API 的核心痛点。",
+    "architectureSummaryZh": "通过云端实时索引数万个开源库按版本切片的官方文档与代码示例，以极简 stdio/HTTP MCP 工具向编码智能体按需注入精确文档片段。",
+    "highlightsZh": [
+      "按具体语义版本号精确拉取最新官方 API 签名与真实可运行代码片段",
+      "支持 npx 一键零配置启动，无需注册 API Key 即可免费使用核心检索能力",
+      "几乎所有主流 AI 编程智能体用户的头号必装文档增强 MCP 服务"
+    ],
+    "targetUsersZh": "所有日常使用 Antigravity 编写现代前后端框架与调用新版 SDK 的开发者",
+    "tags": [
+      "mcp-server",
+      "documentation",
+      "rag",
+      "coding-ai",
+      "TypeScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 98,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 30,
+        "contextEfficiency": 18,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Node.js 18+ (支持 npx 免全局安装)"
+      ],
+      "pluginSlug": "context7-docs",
+      "whyInstall": "Antigravity 编码必装神器之首：仅暴露两个极简工具即可实时查验任意框架最新官方文档，彻底告别过时语法错误。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/upstash/context7 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/context7-docs/。具体要求：\n1. 按 Antigravity 插件规范创建 plugin.json 与 mcp_config.json（使用 npx -y @upstash/context7-mcp）；\n2. 校验 JSON 格式后返回插件管理链接 [`context7-docs`](customization://context7-docs)。",
+      "workspaceInstallPrompt": "请将 Context7 文档检索能力说明集成到当前项目的 .agents/ 目录中，确保升级依赖库时优先通过最新官方文档核对 API。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"context7-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@upstash/context7-mcp\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "免 API Key 开箱即用，Windows PowerShell 与 macOS / Linux 均可直接通过 npx 启动。",
+        "也可在 Antigravity 插件市场搜索官方 Context7 插件一键启用。"
+      ],
+      "detectedFiles": [
+        "package.json",
+        "README.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-29",
+    "lastUpdatedDate": "2026-12-29"
+  },
+  {
+    "id": "anthropics/skills",
+    "owner": "anthropics",
+    "name": "skills",
+    "url": "https://github.com/anthropics/skills",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
+    "stars": 36450,
+    "starsDelta24h": 815,
+    "forks": 3420,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "createdAt": "2025-10-01T12:00:00Z",
+    "pushedAt": "2026-12-29T06:40:00Z",
+    "track": "agy_radar",
+    "category": "coding_ai",
+    "descriptionRaw": "Public repository for Agent Skills (SKILL.md) covering document creation, MCP builder, web testing, and design workflows.",
+    "oneLineSummaryZh": "官方精选 Agent Skills (`SKILL.md`) 标准示范库：涵盖文档办公、MCP 构建器、自动化测试与前端设计SOP",
+    "painPointSolvedZh": "解决复杂专业任务（如精细编辑 DOCX/PDF/PPTX、构建合规 MCP 服务）仅靠临场提示词容易遗漏边界条件的问题。",
+    "architectureSummaryZh": "采用与 Antigravity 完全同源的 `skills/<name>/SKILL.md` + `scripts/` 渐进式披露目录结构，平时仅注入几十字节摘要，按需激活完整 SOP。",
+    "highlightsZh": [
+      "与 Antigravity 原生 SKILL.md 渐进加载规范 100% 兼容（只需确保 frontmatter 含 name 与 description）",
+      "内含 mcp-builder、webapp-testing、docx/pdf/xlsx 等经过大规模实战打磨的高质量技能",
+      "零常驻上下文污染，按需拆分为独立功能插件即可随开随用"
+    ],
+    "targetUsersZh": "希望用专业领域工作流武装 Antigravity 且追求极致 Token 效率的开发者",
+    "tags": [
+      "SKILL.md",
+      "agent-skills",
+      "progressive-disclosure",
+      "workflows"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 96,
+      "scoreBreakdown": {
+        "readiness": 34,
+        "capabilityGain": 28,
+        "contextEfficiency": 20,
+        "healthAndSecurity": 14
+      },
+      "integrationType": "cross_agent_migrated",
+      "transportOrFormat": "skill_md",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "纯 Markdown 技能规范（部分办公脚本需 Python 3.10+）"
+      ],
+      "pluginSlug": "curated-agent-skills",
+      "whyInstall": "SKILL.md 格式与 Antigravity 原生技能完全同构，导入后平时零上下文负担，触发时直接赋予专家级多步执行手册。",
+      "installPrompt": "请帮我从 GitHub 仓库 https://github.com/anthropics/skills 中提取核心开发技能（如 mcp-builder、webapp-testing 等），封装为我的全局 Antigravity 插件 ~/.gemini/config/plugins/curated-agent-skills/，确保每个 skills/<name>/SKILL.md 都包含完整的 name 与 description frontmatter，并返回管理链接 [`curated-agent-skills`](customization://curated-agent-skills)。",
+      "workspaceInstallPrompt": "请从 https://github.com/anthropics/skills 挑选适合当前代码库的技能，复制到当前工作区的 .agents/skills/ 目录下并补齐标准 frontmatter。",
+      "configFilename": "plugin.json",
+      "configSnippet": "{\n  \"name\": \"curated-agent-skills\",\n  \"displayName\": \"Curated Agent Skills\",\n  \"version\": \"1.0.0\",\n  \"description\": \"High-value progressive SKILL.md workflows adapted for Antigravity.\",\n  \"repository\": \"https://github.com/anthropics/skills\",\n  \"suggestedPrompts\": [\n    \"使用 mcp-builder 技能为当前服务设计标准 MCP Server\",\n    \"按照 webapp-testing 技能对本地前端应用执行端到端回归验证\",\n    \"列出已导入的所有专业领域 SKILL 工作流\"\n  ]\n}",
+      "setupNotesZh": [
+        "注意按功能主题拆分插件，确保每个 SKILL.md 头部具有与文件夹同名的 `name` 和非空 `description`。",
+        "纯渐进式加载（Progressive Disclosure），对日常对话响应速度零影响。"
+      ],
+      "detectedFiles": [
+        "skills/mcp-builder/SKILL.md",
+        "skills/webapp-testing/SKILL.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-29",
+    "lastUpdatedDate": "2026-12-29"
+  },
+  {
+    "id": "PopostAI/popost",
+    "owner": "PopostAI",
+    "name": "popost",
+    "url": "https://github.com/PopostAI/popost",
+    "homepage": "https://popost.ai",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/357261964?v=4",
+    "stars": 13494,
+    "starsDelta24h": 162,
+    "forks": 876,
+    "openIssues": 4,
+    "language": "TypeScript",
+    "createdAt": "2026-11-19T07:20:33Z",
+    "pushedAt": "2026-12-30T09:47:16Z",
+    "track": "trending_surge",
+    "category": "multimodal",
+    "descriptionRaw": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+    "oneLineSummaryZh": "面向 AI 智能体的开源短视频与图文二创引擎：支持 10+ 平台链接解析转可编辑工程，原生内置 plugin.json 与 SKILL",
+    "painPointSolvedZh": "解决自媒体与产品增长团队跨平台拆解爆款视频/图文排版、手工重制多尺寸轮播图与字幕工程耗时巨大的痛点。",
+    "architectureSummaryZh": "基于 TypeScript 构建链接结构化提取与 200+ 可编程视觉模板渲染引擎，仓库根目录直接提供标准 `plugin.json`、`AGENTS.md` 与 `skills/popost` 技能目录。",
+    "highlightsZh": [
+      "累计 1.3w+ Stars，支持将 YouTube / TikTok / Instagram 等链接一键还原为可编辑图层工程",
+      "仓库原生自带 `plugin.json` 与 `skills/popost/`，天生为 Coding Agent 驱动多模态创作设计",
+      "支持完全本地免费运行，保护品牌素材与未发布产品宣发资产"
+    ],
+    "targetUsersZh": "独立开发者（Indie Hackers）、产品宣发视频制作者与多模态创意自动化工程师",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "carousel-generator",
+      "TypeScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 96,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 20,
+        "healthAndSecurity": 12
+      },
+      "integrationType": "native_plugin_skill",
+      "transportOrFormat": "plugin_json",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "纯 Markdown / JSON 技能配置（零额外运行时依赖）"
+      ],
+      "pluginSlug": "popost",
+      "whyInstall": "仓库根目录直接包含原生 `plugin.json` 与 `skills/popost` 技能包！装入 Antigravity 后，在编辑器里一句话就能为你的开源项目自动生成产品宣发轮播图与演示视频工程！",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/PopostAI/popost 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/popost/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 原生 Antigravity 技能插件（含 plugin.json 与 skills/*/SKILL.md）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`popost`](customization://popost) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/PopostAI/popost，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/popost/SKILL.md），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "plugin.json",
+      "configSnippet": "{\n  \"name\": \"popost\",\n  \"displayName\": \"popost\",\n  \"version\": \"1.0.0\",\n  \"description\": \"面向 AI 智能体的开源短视频与图文二创引擎：支持 10+ 平台链接解析转可编辑工程，原生内置 plugin.json 与 SKILL\",\n  \"repository\": \"https://github.com/PopostAI/popost\",\n  \"suggestedPrompts\": [\n    \"启用 popost 技能对当前项目进行专业检查与优化\",\n    \"按照 popost 的 SKILL.md 工作流执行任务\",\n    \"查看 popost 插件包含的核心工程规范\"\n  ]\n}",
+      "setupNotesZh": [
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "AGENTS.md",
+        "CLAUDE.md",
+        "package.json",
+        "plugin.json",
+        "skills/popost",
+        "skills/popost/LICENSE"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "walidboulanouar/freefall",
+    "owner": "walidboulanouar",
+    "name": "freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "homepage": "https://freefall.run",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/72222865?v=4",
+    "stars": 47383,
+    "starsDelta24h": 3060,
+    "forks": 7742,
+    "openIssues": 1921,
+    "language": "Python",
+    "license": "MIT",
+    "createdAt": "2026-12-15T00:03:35Z",
+    "pushedAt": "2026-12-30T06:58:55Z",
+    "track": "trending_surge",
+    "category": "multimodal",
+    "descriptionRaw": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "oneLineSummaryZh": "OpenAI Skydive 头号开源替代品：支持任意大模型驱动的 macOS 实时语音+屏幕点击智能体",
+    "painPointSolvedZh": "打破闭源桌面语音控制 Agent 的模型绑定限制，让开发者可用任意云端或本地模型通过语音直接操控屏幕 UI。",
+    "architectureSummaryZh": "基于 Python 构建低延迟音频流识别与 macOS 辅助功能树（Accessibility API）融合管线，同时暴露标准 MCP 工具供外部编码智能体协同调用。",
+    "highlightsZh": [
+      "单日狂揽 +3,060 Stars（总计 4.7w+ Stars），登顶今日 GitHub AI 热度榜首",
+      "支持 Claude、Gemini、OpenAI 与本地 Ollama 模型无缝切换，做到「边说边点」",
+      "内置 MCP 桥接层，可作为桌面视觉与 UI 执行器接入 Agent 工作流"
+    ],
+    "limitationsOrNotesZh": "依赖 macOS 原生屏幕捕获与辅助功能权限，Windows 与 Linux 用户建议选择跨平台的 DeskDive。",
+    "targetUsersZh": "macOS 平台效率极客、多模态桌面 Agent 研究者与无障碍交互开发者",
+    "tags": [
+      "ai-agent",
+      "claude",
+      "computer-use",
+      "desktop-agent",
+      "Python"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 95,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": false,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Python 3.10+ / uv (推荐使用 uvx 启动)"
+      ],
+      "pluginSlug": "freefall",
+      "whyInstall": "在 macOS 上可为 Antigravity 赋予本地桌面 GUI 视觉感知与点击操控能力，实现跨原生应用的自动化测试与联调。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/walidboulanouar/freefall 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/freefall/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`freefall`](customization://freefall) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/walidboulanouar/freefall，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/freefall/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"freefall-mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"freefall\",\n        \"--mcp\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/freefall/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "注意：该项目依赖 macOS 原生系统接口，仅限 macOS 环境安装使用（Windows 推荐使用跨平台的 DeskDive）。"
+      ],
+      "detectedFiles": [
+        "README.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "wrong-nebula/sculta",
+    "owner": "wrong-nebula",
+    "name": "sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/263823322?v=4",
+    "stars": 42221,
+    "starsDelta24h": 1523,
+    "forks": 3235,
+    "openIssues": 284,
+    "language": "Rust",
+    "license": "MIT",
+    "createdAt": "2026-12-02T18:09:07Z",
+    "pushedAt": "2026-12-29T09:22:53Z",
+    "track": "trending_surge",
+    "category": "mcp_tooling",
+    "descriptionRaw": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "oneLineSummaryZh": "专为 AI 智能体打造的 1.2MB 纯 Rust 3D 几何建模引擎，内置 CLI 与原生 MCP Server",
+    "painPointSolvedZh": "解决传统无头 Blender 体积庞大（数百 MB）、启动慢且脚本 API 易导致大模型几何幻觉的工程痛点。",
+    "architectureSummaryZh": "采用纯 Rust 从零实现参数化 B-rep 边界表示几何内核，编译体积仅 1.2MB，原生支持导出 glTF/3MF/STEP 并内置 stdio MCP 协议服务端。",
+    "highlightsZh": [
+      "零外部重型依赖，毫秒级冷启动，专为 LLM/Agent 参数化建模指令设计",
+      "原生内置 MCP Server 与确定性几何布尔运算反馈，大幅提升 AI 3D 建模准确率",
+      "直接输出工业与 3D 打印标准格式（3MF / glTF / OBJ），跨 Win/Mac/Linux 全平台运行"
+    ],
+    "targetUsersZh": "3D 打印与 CAD 自动化开发者、游戏资产生成工程师、具身智能仿真开发者",
+    "tags": [
+      "3d",
+      "3mf",
+      "ai-agents",
+      "cad",
+      "Rust"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 95,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Node.js 18+ (支持 npx 免全局安装)"
+      ],
+      "pluginSlug": "sculta",
+      "whyInstall": "让 Antigravity 无需安装庞大的 Blender 即可直接在对话中完成精确 3D 参数化建模、网格校验与 glTF/3MF 资产导出。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/wrong-nebula/sculta 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/sculta/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`sculta`](customization://sculta) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/wrong-nebula/sculta，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/sculta/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"sculta-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"sculta-3d\",\n        \"mcp\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/sculta/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "AGENTS.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "context-dot-dev/blood-browser",
+    "owner": "context-dot-dev",
+    "name": "blood-browser",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "homepage": "https://bloodbrowser.context.dev",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/168444613?v=4",
+    "stars": 5206,
+    "starsDelta24h": 1146,
+    "forks": 389,
+    "openIssues": 406,
+    "language": "JavaScript",
+    "license": "MIT",
+    "createdAt": "2026-12-25T22:36:33Z",
+    "pushedAt": "2026-12-30T11:26:04Z",
+    "track": "rising_newcomer",
+    "category": "mcp_tooling",
+    "descriptionRaw": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "oneLineSummaryZh": "单文件超轻量无头浏览器引擎：集 HTML 转 Markdown、截图、Playwright 兼容与 MCP Server 于一体",
+    "painPointSolvedZh": "消除传统 Chromium 无头浏览器动辄数百 MB 内存开销与复杂驱动配置，让 AI 智能体极速完成网页抓取与交互。",
+    "architectureSummaryZh": "统一封装 CDP 协议、DOM 清洗转 Markdown 管线以及标准 MCP 工具集（导航、点击、截图、提取），单命令即可作为 stdio MCP 服务启动。",
+    "highlightsZh": [
+      "单文件极简分发，5 天突破 5,200+ Stars（今日新增 +1,146 ★）",
+      "原生将复杂动态网页净化为高信噪比 Markdown，大幅节省大模型上下文 Token",
+      "同时兼容 Playwright/Puppeteer 调用习惯与开箱即用的 MCP Server 模式"
+    ],
+    "targetUsersZh": "构建联网调研 Agent、自动化测试与实时文档抓取工作流的全栈开发者",
+    "tags": [
+      "automation",
+      "blood",
+      "browser",
+      "cdp",
+      "JavaScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 95,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Node.js 18+ (支持 npx 免全局安装)"
+      ],
+      "pluginSlug": "blood-browser",
+      "whyInstall": "接入 Antigravity 后可作为极速网页转 Markdown 与自动化截图 MCP 工具，抓取动态技术文档时比传统爬虫更省 Token。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/context-dot-dev/blood-browser 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/blood-browser/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`blood-browser`](customization://blood-browser) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/context-dot-dev/blood-browser，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/blood-browser/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"blood-browser-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"blood-browser\",\n        \"--mcp\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/blood-browser/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "README.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "lymvista/DeskDive",
+    "owner": "lymvista",
+    "name": "DeskDive",
+    "url": "https://github.com/lymvista/DeskDive",
+    "homepage": "https://deskdive.dev/",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/198450792?v=4",
+    "stars": 7199,
+    "starsDelta24h": 477,
+    "forks": 813,
+    "openIssues": 32,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "createdAt": "2026-12-15T09:45:49Z",
+    "pushedAt": "2026-12-29T13:16:48Z",
+    "track": "rising_newcomer",
+    "category": "mcp_tooling",
+    "descriptionRaw": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+    "oneLineSummaryZh": "体积不足 25MB 的原生 Rust 跨平台桌面操控 MCP Server：小于 6ms 极速截屏，支持 Win/Mac/Linux",
+    "painPointSolvedZh": "填补 Windows 与 Linux 平台缺乏高性能、低延迟开源桌面 Computer-Use MCP 服务的空白。",
+    "architectureSummaryZh": "采用纯 Rust 调用各操作系统底层图形帧缓冲接口实现 <6ms 屏幕捕获，通过标准 stdio MCP 协议向编程智能体暴露屏幕视觉与键鼠动作，并支持人工随时一键接管。",
+    "highlightsZh": [
+      "安装包仅 <=25 MiB，跨 Windows、macOS、Linux 三大桌面系统原生高速运行",
+      "<6ms 帧捕获延迟配合即时人工接管热键（Instant Takeover），兼顾效率与安全可控",
+      "专为 Coding Agent 桌面 GUI 联调优化，不绑定任何特定视觉大模型"
+    ],
+    "targetUsersZh": "开发桌面客户端（Electron/Qt/WinUI/Tauri）并希望用 Antigravity 自动完成桌面 UI 验证的工程师",
+    "tags": [
+      "claude-code",
+      "codex",
+      "computer-use",
+      "computer-use-agent",
+      "Rust"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 95,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Node.js 18+ (支持 npx 免全局安装)"
+      ],
+      "pluginSlug": "deskdive",
+      "whyInstall": "Windows PowerShell 下极佳的桌面 GUI 自动化 MCP 插件，让 Antigravity 不仅能验证 Web 页面，还能截屏并协助调试本地桌面应用程序！",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/lymvista/DeskDive 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/deskdive/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`deskdive`](customization://deskdive) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/lymvista/DeskDive，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/deskdive/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"deskdive-mcp\": {\n      \"command\": \"deskdive\",\n      \"args\": [\n        \"mcp\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/deskdive/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "README.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "Bndrwe/bob",
+    "owner": "Bndrwe",
+    "name": "bob",
+    "url": "https://github.com/Bndrwe/bob",
+    "homepage": "https://github.com/bndrwe/bob/releases/latest",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/208378793?v=4",
+    "stars": 5090,
+    "starsDelta24h": 438,
+    "forks": 483,
+    "openIssues": 82,
+    "language": "Python",
+    "license": "MIT",
+    "createdAt": "2026-12-18T20:56:48Z",
+    "pushedAt": "2026-12-30T03:56:10Z",
+    "track": "rising_newcomer",
+    "category": "mcp_tooling",
+    "descriptionRaw": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+    "oneLineSummaryZh": "零外部依赖的单文件 Python 3D 建模、布光与光线追踪渲染引擎（专为 AI Agent 设计）",
+    "painPointSolvedZh": "让大模型仅凭单个轻量 Python 文件即可完成从三维几何构建、材质布光到高清渲染出图的完整闭环。",
+    "architectureSummaryZh": "用纯 Python 浓缩场景图描述、软光栅/路径追踪渲染与 Agent 友好的声明式 API，无任何 C++ 编译依赖即可生成渲染图像。",
+    "highlightsZh": [
+      "真正零第三方重依赖、单文件即拷即用，跨平台兼容性极强",
+      "内置针对 LLM 空间推理优化的坐标系与语义化灯光预设，减少视觉穿模",
+      "支持以 MCP 工具或命令行脚本形态直接嵌入 Agent 创意生成流水线"
+    ],
+    "targetUsersZh": "希望用 AI 快速生成产品示意图、几何可视化与科学配图的开发者",
+    "tags": [
+      "3d",
+      "agents",
+      "ai-agents",
+      "cad",
+      "Python"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 95,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Python 3.10+ / uv (推荐使用 uvx 启动)"
+      ],
+      "pluginSlug": "bob",
+      "whyInstall": "体积轻巧且兼容 Windows Python 环境，装入 Antigravity 后可随时在本地生成干净的 3D 架构示意与几何渲染图。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/Bndrwe/bob 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/bob/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`bob`](customization://bob) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/Bndrwe/bob，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/bob/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"bob-3d-mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"--from\",\n        \"git+https://github.com/Bndrwe/bob\",\n        \"bob-mcp\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/bob/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "README.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "future-agi/omega",
+    "owner": "future-agi",
+    "name": "omega",
+    "url": "https://github.com/future-agi/omega",
+    "homepage": "https://futureagi.com",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/147392366?v=4",
+    "stars": 7910,
+    "starsDelta24h": 392,
+    "forks": 174,
+    "openIssues": 136,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "createdAt": "2026-12-10T07:24:56Z",
+    "pushedAt": "2026-12-30T11:21:07Z",
+    "track": "rising_newcomer",
+    "category": "agent",
+    "descriptionRaw": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "oneLineSummaryZh": "面向长周期自主演进智能体团队（Autonomous Agent Teams）的新一代开源编排框架",
+    "painPointSolvedZh": "解决多智能体在长时运行任务中容易出现目标漂移、上下文爆炸以及缺乏执行后自我反思优化机制的难题。",
+    "architectureSummaryZh": "基于 TypeScript 构建事件驱动的多 Agent 协作运行时，支持长短期分层记忆、工具执行轨迹自评估以及标准 MCP 服务生态双向接入。",
+    "highlightsZh": [
+      "Apache-2.0 宽松商用协议，20 天内突破 7,900+ Stars",
+      "内置执行轨迹评估与提示词自演进（Self-Improving）闭环",
+      "原生兼容 MCP 协议与主流编码 Agent 插件清单，既能调外部工具也能被编码助手调用"
+    ],
+    "targetUsersZh": "构建企业级长周期自动化智能体团队、后台值守流水线的 AI 应用架构师",
+    "tags": [
+      "agent-framework",
+      "ai-agents",
+      "autonomous-agents",
+      "mcp",
+      "TypeScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 95,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Node.js 18+ (支持 npx 免全局安装)"
+      ],
+      "pluginSlug": "omega",
+      "whyInstall": "可作为 MCP 服务或开发技能引入 Antigravity，辅助快速脚手架搭建具备自评估能力的多智能体后端服务。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/future-agi/omega 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/omega/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`omega`](customization://omega) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/future-agi/omega，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/omega/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"omega-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@future-agi/omega\",\n        \"mcp\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/omega/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        ".claude-plugin/plugin.json",
+        "package.json"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "qybaihe/bla",
+    "owner": "qybaihe",
+    "name": "bla",
+    "url": "https://github.com/qybaihe/bla",
+    "homepage": "https://bla.tools",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/137127051?v=4",
+    "stars": 9430,
+    "starsDelta24h": 113,
+    "forks": 1129,
+    "openIssues": 7,
+    "language": "TypeScript",
+    "license": "MIT",
+    "createdAt": "2026-10-25T05:25:45Z",
+    "pushedAt": "2026-12-30T05:52:10Z",
+    "track": "trending_surge",
+    "category": "mcp_tooling",
+    "descriptionRaw": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+    "oneLineSummaryZh": "专门防御 AI 逆向工程智能体（REA）的开源蓝军加固 MCP Server 与 CLI 工具链",
+    "painPointSolvedZh": "随着 AI 逆向分析智能体崛起，传统前端包、Electron ASAR、Python 字节码与本地模型权重面临被 AI 秒级自动化还原的新型安全威胁。",
+    "architectureSummaryZh": "基于 TypeScript 实现针对大模型上下文窗口与反编译推理特征的对抗性混淆、符号诱饵注入与完整性校验管线，原生提供 `.mcp.json` 与 CLI。",
+    "highlightsZh": [
+      "覆盖 JS/TS、Electron ASAR、WASM、Python、原生二进制、SQLite 与 GGUF/Safetensors 保护",
+      "独创针对 LLM 逆向推理注意力的对抗结构设计，有效阻断自动化 AI 逆向流水线",
+      "原生内置 MCP Server（`bla-agents`），发布构建前可由编码 Agent 自动完成加固体检"
+    ],
+    "targetUsersZh": "桌面软件（Electron/Tauri）开发者、端侧 AI 模型分发团队与软件安全工程师",
+    "tags": [
+      "adversarial-ai",
+      "ai-security",
+      "android-security",
+      "binary-protection",
+      "TypeScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 95,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Node.js 18+ (支持 npx 免全局安装)"
+      ],
+      "pluginSlug": "bla",
+      "whyInstall": "通过 `npx -y bla-agents` 即可作为标准 MCP Server 接入 Antigravity，让你在打包发布桌面应用或前端制品前一键完成防 AI 逆向安全扫描与加固！",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/qybaihe/bla 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/bla/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`bla`](customization://bla) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/qybaihe/bla，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/bla/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"bla-security-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"bla-agents\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/bla/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "AGENTS.md",
+        ".claude-plugin/plugin.json",
+        ".mcp.json",
+        "package.json"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "repomix/repomix",
+    "owner": "repomix",
+    "name": "repomix",
+    "url": "https://github.com/repomix/repomix",
+    "homepage": "https://repomix.com",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/192639500?v=4",
+    "stars": 28940,
+    "starsDelta24h": 510,
+    "forks": 1490,
+    "language": "TypeScript",
+    "license": "MIT",
+    "createdAt": "2024-04-12T09:00:00Z",
+    "pushedAt": "2026-12-29T09:10:00Z",
+    "track": "agy_radar",
+    "category": "rag",
+    "descriptionRaw": "Pack your entire repository into a single, AI-friendly file with tree-sitter compression, token counting, and MCP server support.",
+    "oneLineSummaryZh": "基于 Tree-sitter AST 压缩与敏感密钥拦截的代码库上下文打包器，同时提供 CLI 与 MCP Server",
+    "painPointSolvedZh": "解决在分析跨仓库依赖或外部参考源码时，逐个读取文件效率低下且容易误把密钥与构建产物塞爆上下文窗口的问题。",
+    "architectureSummaryZh": "结合 `.gitignore` 感知、Secretlint 安全脱敏与 Tree-sitter 语法树签名提取（仅保留接口与函数签名可压缩 70% Token），支持 CLI 与 `repomix --mcp` 双模式。",
+    "highlightsZh": [
+      "内置 Tree-sitter 智能压缩模式，提取外部大型源码库核心架构骨架仅需极少 Token",
+      "集成 Secretlint 自动扫描拦截 API Key 与私钥泄露风险",
+      "原生内置 `--mcp` 模式与 `npx repomix` 免安装调用，跨平台完美兼容"
+    ],
+    "targetUsersZh": "经常需要让 Antigravity 参考第三方源码仓库、做全仓架构评审或跨项目迁移的工程师",
+    "tags": [
+      "context-engineering",
+      "mcp-server",
+      "tree-sitter",
+      "cli",
+      "TypeScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 94,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 28,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "agent_cli",
+      "transportOrFormat": "cli",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Node.js 18+ (支持 npx repomix 直接运行)"
+      ],
+      "pluginSlug": "repomix-context",
+      "whyInstall": "既可作为零常驻开销的 Agent CLI 供终端调用，也能开启 `--mcp` 远程打包任意 GitHub 仓库的 AST 骨架，跨仓调研效率翻倍！",
+      "installPrompt": "请帮我将 GitHub 项目 https://github.com/repomix/repomix 封装为我的全局 Antigravity 插件 ~/.gemini/config/plugins/repomix-context/，包含 plugin.json、mcp_config.json（使用 npx -y repomix --mcp）以及指导何时使用 --compress Tree-sitter 压缩的 skills/repomix/SKILL.md，完成后返回管理链接 [`repomix-context`](customization://repomix-context)。",
+      "workspaceInstallPrompt": "请在当前项目的 .agents/skills/repomix/SKILL.md 中添加使用 `npx -y repomix --compress` 快速导出架构上下文的工作流规范。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"repomix-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"repomix\",\n        \"--mcp\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "无需任何 API Key，Windows PowerShell 下直接通过 `npx -y repomix --mcp` 稳定运行。",
+        "配套 SKILL.md 使用 `--compress` 参数可在分析大型第三方库时节省约 70% 上下文开销。"
+      ],
+      "detectedFiles": [
+        "package.json",
+        "README.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-29",
+    "lastUpdatedDate": "2026-12-29"
+  },
+  {
+    "id": "l0ng-ai/openidea",
+    "owner": "l0ng-ai",
+    "name": "openidea",
+    "url": "https://github.com/l0ng-ai/openidea",
+    "homepage": "https://openidea.sh",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/24760907?v=4",
+    "stars": 18085,
+    "starsDelta24h": 217,
+    "forks": 1817,
+    "openIssues": 766,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "createdAt": "2026-10-21T12:23:14Z",
+    "pushedAt": "2026-12-30T11:36:38Z",
+    "track": "trending_surge",
+    "category": "coding_ai",
+    "descriptionRaw": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+    "oneLineSummaryZh": "基于 Rust 打造的多智能体并行开发开源 IDE，内置 60+ 语言智能分析、数据库与 HTTP 客户端",
+    "painPointSolvedZh": "解决传统编辑器在同时并行运行多个 Coding Agent 时容易发生工作区文件冲突、缺乏隔离沙盒与统一验证视图的痛点。",
+    "architectureSummaryZh": "底层采用高性能 Rust 核心配合 TypeScript 扩展层，内置 Git Worktree 级多 Agent 并行工作区，并在仓库 `.agents/skills/` 中沉淀了标准化的 PR 审查与自动验证 `SKILL.md`。",
+    "highlightsZh": [
+      "支持 macOS、Windows、Linux 三端原生运行，内置 DAP 调试器、数据库与接口调试面板",
+      "原生采用 `.agents/skills/pr/SKILL.md` 与 `verify/SKILL.md` 标准渐进式技能目录",
+      "超过 1.8w+ Stars，Apache-2.0 开源协议，工程架构规范度极高"
+    ],
+    "targetUsersZh": "追求极致响应速度与多 Agent 并行工程验证流的专业软件工程师",
+    "tags": [
+      "code-editor",
+      "cross-platform",
+      "dap",
+      "database-client",
+      "TypeScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 94,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 24,
+        "contextEfficiency": 20,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "native_plugin_skill",
+      "transportOrFormat": "skill_md",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "纯 Markdown / JSON 技能配置（零额外运行时依赖）"
+      ],
+      "pluginSlug": "openidea",
+      "whyInstall": "仓库内 `.agents/skills/pr/SKILL.md` 与 `verify/SKILL.md` 均严格遵循 Antigravity 渐进加载技能格式，提取封装后可大幅提升 PR 自检与构建验证质量！",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/l0ng-ai/openidea 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/openidea/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 Antigravity 迁移插件（自动将其中的 Claude Code / Cursor 技能与规则转换为符合 Antigravity 规范的 skills/*/SKILL.md 或 rules/AGENTS.md）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`openidea`](customization://openidea) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/l0ng-ai/openidea，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/openidea/SKILL.md），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "plugin.json",
+      "configSnippet": "{\n  \"name\": \"openidea\",\n  \"displayName\": \"openidea\",\n  \"version\": \"1.0.0\",\n  \"description\": \"基于 Rust 打造的多智能体并行开发开源 IDE，内置 60+ 语言智能分析、数据库与 HTTP 客户端\",\n  \"repository\": \"https://github.com/l0ng-ai/openidea\",\n  \"suggestedPrompts\": [\n    \"启用 openidea 技能对当前项目进行专业检查与优化\",\n    \"按照 openidea 的 SKILL.md 工作流执行任务\",\n    \"查看 openidea 插件包含的核心工程规范\"\n  ]\n}",
+      "setupNotesZh": [
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        ".agents/skills/pr",
+        ".agents/skills/pr/SKILL.md",
+        ".agents/skills/verify",
+        ".agents/skills/verify/SKILL.md",
+        ".claude",
+        ".claude/skills"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "microsoft/FreeHand",
+    "owner": "microsoft",
+    "name": "FreeHand",
+    "url": "https://github.com/microsoft/FreeHand",
+    "homepage": "https://microsoft.github.io/FreeHand/",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+    "stars": 15315,
+    "starsDelta24h": 184,
+    "forks": 1319,
+    "openIssues": 634,
+    "language": "Python",
+    "license": "MIT",
+    "createdAt": "2026-11-17T09:07:41Z",
+    "pushedAt": "2026-12-30T11:35:01Z",
+    "track": "trending_surge",
+    "category": "agent",
+    "descriptionRaw": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+    "oneLineSummaryZh": "微软开源的「苦涩的教训」极简 Agent Harness：仅保留单命令工具、200 词提示词与成本/上下文仪表盘",
+    "painPointSolvedZh": "印证强化学习之父《The Bitter Lesson》：繁琐僵化的预设工作流反而束缚前沿推理模型上限，提供零束缚、可精确度量成本与上下文的极简底座。",
+    "architectureSummaryZh": "基于 Python 构建极简沙盒执行环，剔除冗余提示词脚手架，赋予前沿大模型自主上下文裁剪权，并实时计量 Token、耗时与预算消耗。",
+    "highlightsZh": [
+      "微软官方开源（1.5w+ Stars），引发 AI Agent 架构界对「重工作流 vs 极简 Harness」深度探讨",
+      "内置精确的 Context / Cost / Time 实时度量衡与评测基准对比工具",
+      "仓库包含规范的 `AGENTS.md` 与 `pyproject.toml` CLI 入口，开箱可测"
+    ],
+    "targetUsersZh": "AI Agent 架构研究者、大模型能力评测工程师与极简主义工具构建者",
+    "tags": [
+      "agent-harness",
+      "agentopt",
+      "ai-agents",
+      "cli",
+      "Python"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 93,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 24,
+        "contextEfficiency": 19,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "agent_cli",
+      "transportOrFormat": "cli",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Python 3.10+ / uv (推荐使用 uvx 启动)"
+      ],
+      "pluginSlug": "freehand",
+      "whyInstall": "安装为 Antigravity 的 Agent CLI 辅助技能后，可用于对不同模型与极简沙盒策略进行标准化的成本与任务完成率基准测试。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/microsoft/FreeHand 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/freehand/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 Antigravity CLI 辅助技能插件（指导检查/安装该 CLI 并编写对应的 skills/freehand/SKILL.md 调用手册）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`freehand`](customization://freehand) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/microsoft/FreeHand，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/freehand/SKILL.md），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "plugin.json",
+      "configSnippet": "{\n  \"name\": \"freehand\",\n  \"displayName\": \"FreeHand\",\n  \"version\": \"1.0.0\",\n  \"description\": \"The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash\",\n  \"repository\": \"https://github.com/microsoft/FreeHand\",\n  \"suggestedPrompts\": [\n    \"使用 FreeHand 技能分析当前工作区并给出执行建议\",\n    \"按照 FreeHand 最佳实践检查当前代码改动\",\n    \"展示 FreeHand 插件支持的核心工作流\"\n  ]\n}",
+      "setupNotesZh": [
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "AGENTS.md",
+        "desktop/package.json",
+        "pyproject.toml"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "yetone/alma",
+    "owner": "yetone",
+    "name": "alma",
+    "url": "https://github.com/yetone/alma",
+    "homepage": "https://alma.now",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/1206493?v=4",
+    "stars": 8192,
+    "starsDelta24h": 1370,
+    "forks": 1310,
+    "openIssues": 1210,
+    "language": "Go",
+    "license": "MIT",
+    "createdAt": "2026-12-24T12:09:19Z",
+    "pushedAt": "2026-12-30T10:48:49Z",
+    "track": "rising_newcomer",
+    "category": "agent",
+    "descriptionRaw": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "oneLineSummaryZh": "全平台 AI Agent 运行底座与图形化调度客户端，支持桌面与移动端统一编排多智能体",
+    "painPointSolvedZh": "解决开发者在本地终端运行的多个编码智能体缺乏跨设备可视化监控、远程接管与状态同步的痛点。",
+    "architectureSummaryZh": "后端基于 Go 构建高性能 Agent Harness 守护进程，支持 MCP 工具挂载与会话流式持久化，并提供覆盖桌面与移动端的统一客户端。",
+    "highlightsZh": [
+      "上线不足一周斩获 8,100+ Stars，单日新增 +1,370 ★ 的现象级黑马项目",
+      "横跨 Windows、macOS、Linux、iOS 与 Android 五端实时同步 Agent 执行状态",
+      "仓库内置 AGENTS.md 规范与标准工具扩展接口，便于与现有研发工具链打通"
+    ],
+    "targetUsersZh": "同时并行驱动多个编程 Agent 的重度 AI 开发者与远程研发团队",
+    "tags": [
+      "Go"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 87,
+      "scoreBreakdown": {
+        "readiness": 27,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Go 运行环境或官方 Release 二进制"
+      ],
+      "pluginSlug": "alma",
+      "whyInstall": "仓库沉淀了清晰的多端 Agent 协同规范与守护进程接口，适合封装为辅助技能配合 Antigravity 管理长周期后台任务。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/yetone/alma 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/alma/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`alma`](customization://alma) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/yetone/alma，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/alma/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"alma-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"yetone/alma\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/alma/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "AGENTS.md",
+        "CLAUDE.md",
+        "package.json"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "erkamyaman/rust-anything",
+    "owner": "erkamyaman",
+    "name": "rust-anything",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "homepage": "https://rustanything.ai",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
+    "stars": 18833,
+    "starsDelta24h": 226,
+    "forks": 1588,
+    "openIssues": 13,
+    "language": "Rust",
+    "license": "MIT",
+    "createdAt": "2026-11-16T12:10:36Z",
+    "pushedAt": "2026-12-30T11:37:35Z",
+    "track": "trending_surge",
+    "category": "coding_ai",
+    "descriptionRaw": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "oneLineSummaryZh": "渐进式多语言代码转 Rust 验证引擎：逐模块重构为 Rust 并与原程序实时等价性对拍校验",
+    "painPointSolvedZh": "解决利用 AI 将大型存量项目（TS/Python/Go/Java/C 等）迁移至 Rust 时「一次性重写必崩、行为不一致难排查」的核心痛点。",
+    "architectureSummaryZh": "通过构建模块级 FFI/HTTP 影子对拍沙盒与 `.mcp.json` 工具链，驱动 AI 编程智能体每次仅重写一个最小单元并自动运行输入输出差分验证。",
+    "highlightsZh": [
+      "支持 TypeScript、Python、Go、Java、C#、PowerShell 等 12+ 种源语言渐进迁移",
+      "每一步迁移均通过真实输入输出差分断言，杜绝大模型重写引入隐蔽逻辑回归",
+      "仓库原生提供 `.mcp.json` 与 Agent 技能清单，专为配合编程智能体协同设计"
+    ],
+    "targetUsersZh": "需要将性能瓶颈模块安全重构为 Rust 的后端架构师与基础设施工程师",
+    "tags": [
+      "agent-skills",
+      "claude-code",
+      "cli",
+      "code-migration",
+      "Rust"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 87,
+      "scoreBreakdown": {
+        "readiness": 27,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Rust 运行环境或官方 Release 二进制"
+      ],
+      "pluginSlug": "rust-anything",
+      "whyInstall": "仓库原生自带 `.mcp.json` 与代码迁移验证工作流，装入 Antigravity 后可化身「带自动化对拍校验的 Rust 重构专家」！",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/erkamyaman/rust-anything 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/rust-anything/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`rust-anything`](customization://rust-anything) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/erkamyaman/rust-anything，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/rust-anything/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"rust-anything-mcp\": {\n      \"command\": \"rust-anything\",\n      \"args\": [\n        \"mcp\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/rust-anything/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        ".claude-plugin",
+        ".claude-plugin/marketplace.json",
+        ".mcp.json",
+        "CLAUDE.md",
+        "demo/pro-http/package.json"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "51bodila/all-uncensored-ai",
+    "owner": "51bodila",
+    "name": "all-uncensored-ai",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "homepage": "https://0xcodila.com/uncensored-ai/",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/360441996?v=4",
+    "stars": 9750,
+    "starsDelta24h": 492,
+    "forks": 1075,
+    "openIssues": 76,
+    "language": "Python",
+    "license": "MIT",
+    "createdAt": "2026-12-10T16:25:28Z",
+    "pushedAt": "2026-12-28T07:22:11Z",
+    "track": "rising_newcomer",
+    "category": "llm_finetune",
+    "descriptionRaw": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "oneLineSummaryZh": "一键硬件探测与本地私有开源大模型（Ollama / GGUF）自动选型、量化调优命令行工具",
+    "painPointSolvedZh": "解决普通开发者面对海量 GGUF 量化版本时不知如何匹配本机显存/内存以及手动调优推理参数繁琐的问题。",
+    "architectureSummaryZh": "基于 Python 自动采集本机 GPU 显存、CPU 指令集与内存带宽，匹配最优量化位宽模型并自动完成 Ollama 拉取与上下文参数调优。",
+    "highlightsZh": [
+      "一条命令自动完成本机算力体检、最优开源模型推荐与离线部署",
+      "全程本地离线运行，保障敏感代码与私有数据零外泄",
+      "仓库内置 AGENTS.md 与 GEMINI.md 规范文档，方便 AI 助手直接调用管理本地模型"
+    ],
+    "targetUsersZh": "需要在本地笔记本或工作站快速搭建离线开源大模型推理环境的开发者",
+    "tags": [
+      "abliterated",
+      "cli",
+      "gguf",
+      "llm",
+      "Python"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 85,
+      "scoreBreakdown": {
+        "readiness": 27,
+        "capabilityGain": 24,
+        "contextEfficiency": 19,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "cross_agent_migrated",
+      "transportOrFormat": "claude_plugin",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "纯 Markdown / JSON 配置（零额外运行时依赖）"
+      ],
+      "pluginSlug": "all-uncensored-ai",
+      "whyInstall": "仓库自带 GEMINI.md 与 AGENTS.md 操作指南，封装为技能后可让 Antigravity 根据本机硬件自动为你管理和调优本地 Ollama 模型。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/51bodila/all-uncensored-ai 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/all-uncensored-ai/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 Antigravity 迁移插件（自动将其中的 Claude Code / Cursor 技能与规则转换为符合 Antigravity 规范的 skills/*/SKILL.md 或 rules/AGENTS.md）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`all-uncensored-ai`](customization://all-uncensored-ai) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/51bodila/all-uncensored-ai，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/all-uncensored-ai/SKILL.md），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "plugin.json",
+      "configSnippet": "{\n  \"name\": \"all-uncensored-ai\",\n  \"displayName\": \"all-uncensored-ai\",\n  \"version\": \"1.0.0\",\n  \"description\": \"Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Olla\",\n  \"repository\": \"https://github.com/51bodila/all-uncensored-ai\",\n  \"suggestedPrompts\": [\n    \"使用 all-uncensored-ai 技能分析当前工作区并给出执行建议\",\n    \"按照 all-uncensored-ai 最佳实践检查当前代码改动\",\n    \"展示 all-uncensored-ai 插件支持的核心工作流\"\n  ]\n}",
+      "setupNotesZh": [
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "AGENTS.md",
+        "GEMINI.md",
+        "CLAUDE.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  },
+  {
+    "id": "mdiri-ai/SoduWork",
+    "owner": "mdiri-ai",
+    "name": "SoduWork",
+    "url": "https://github.com/mdiri-ai/SoduWork",
+    "homepage": "https://www.soduwork.ai",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/342439292?v=4",
+    "stars": 10365,
+    "starsDelta24h": 124,
+    "forks": 1054,
+    "openIssues": 95,
+    "language": "JavaScript",
+    "createdAt": "2026-10-29T02:43:14Z",
+    "pushedAt": "2026-12-30T11:04:51Z",
+    "track": "trending_surge",
+    "category": "agent",
+    "descriptionRaw": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+    "oneLineSummaryZh": "支持私有化自托管的团队级多智能体协作与跨 Harness 调度引擎",
+    "painPointSolvedZh": "解决企业研发团队内部各自使用不同 Agent 工具导致知识孤岛、任务状态不可见与权限审计缺失的难题。",
+    "architectureSummaryZh": "采用 JavaScript 全栈架构实现多 Harness 统一接入层、任务看板触发器与共享工具网关，支持通过 MCP 协议与个人开发终端双向联动。",
+    "highlightsZh": [
+      "突破 10,000+ Stars，支持 Docker 一键私有化部署，数据完全掌控在团队内网",
+      "打通任务分配、多 Agent 接力执行与人工 Code Review 审批节点",
+      "内置 `AGENTS.md` 协作约定，方便团队成员的本地智能体无缝对接团队工作流"
+    ],
+    "targetUsersZh": "需要落地团队级 AI 研发协同与私有化 Agent 治理的技术负责人与平台团队",
+    "tags": [
+      "agent-harness",
+      "agent-orchestration",
+      "agent-workflows",
+      "ai-agents",
+      "JavaScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 84,
+      "scoreBreakdown": {
+        "readiness": 27,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 12
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Node.js 18+ (支持 npx 免全局安装)"
+      ],
+      "pluginSlug": "soduwork",
+      "whyInstall": "接入 Antigravity 后可将本地编码任务与团队自托管的 SoduWork 看板与共享知识上下文无缝同步。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/mdiri-ai/SoduWork 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/soduwork/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`soduwork`](customization://soduwork) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/mdiri-ai/SoduWork，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/soduwork/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"soduwork-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"mdiri-ai/SoduWork\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/soduwork/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "AGENTS.md"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2026-12-30"
+  }
+]

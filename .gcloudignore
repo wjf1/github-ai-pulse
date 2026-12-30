@@ -1,0 +1,7 @@
+# Keep prebuilt out/ folder for Google Cloud Run Starter Tier (--no-build) direct upload!
+.git
+.next/
+node_modules/
+.env
+.env.local
+*.log
