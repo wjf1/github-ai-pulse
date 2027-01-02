@@ -6,15 +6,14 @@
     "url": "https://github.com/ccch1mneyyy/dsh-Go",
     "homepage": "https://go.chimneys.ai",
     "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?v=4",
-    "stars": 87614,
-    "starsDelta24h": 2216,
-    "starsDelta7d": 13294,
-    "forks": 3611,
-    "openIssues": 2314,
+    "stars": 88990,
+    "starsDelta24h": 1376,
+    "forks": 3641,
+    "openIssues": 2340,
     "language": "Dart",
     "license": "AGPL-3.0",
     "createdAt": "2026-10-25T08:09:52Z",
-    "pushedAt": "2027-01-01T05:08:50Z",
+    "pushedAt": "2027-01-01T22:29:21Z",
     "track": "trending_surge",
     "category": "coding_ai",
     "descriptionRaw": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -72,7 +71,7 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "vercel-labs/ui",
@@ -81,14 +80,14 @@
     "url": "https://github.com/vercel-labs/ui",
     "homepage": "https://ui-sdk.dev",
     "avatarUrl": "https://avatars.githubusercontent.com/u/108547162?v=4",
-    "stars": 9384,
+    "stars": 9396,
     "starsDelta24h": 113,
-    "forks": 368,
-    "openIssues": 258,
+    "forks": 367,
+    "openIssues": 279,
     "language": "TypeScript",
     "license": "Apache-2.0",
     "createdAt": "2026-10-26T17:39:27Z",
-    "pushedAt": "2026-12-31T08:36:17Z",
+    "pushedAt": "2027-01-02T03:11:04Z",
     "track": "trending_surge",
     "category": "coding_ai",
     "descriptionRaw": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
@@ -146,7 +145,7 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "upstash/context7",
@@ -447,10 +446,10 @@
     "url": "https://github.com/mattpocock/skills",
     "homepage": "https://aihero.dev/skills",
     "avatarUrl": "https://github.com/mattpocock.png?size=120",
-    "stars": 363756,
-    "starsDelta24h": 1489,
-    "forks": 30760,
-    "openIssues": 249,
+    "stars": 365072,
+    "starsDelta24h": 1316,
+    "forks": 30861,
+    "openIssues": 241,
     "language": "Shell",
     "license": "MIT",
     "createdAt": "2026-02-03T11:15:53Z",
@@ -462,7 +461,7 @@
     "painPointSolvedZh": "解决 AI 编程助手在大型代码库中缺乏工程规范约束、重复踩坑以及复杂工作流难以标准化复用的痛点。",
     "architectureSummaryZh": "基于 Shell 构建（MIT 协议），具备清晰的 Agent 生态集成接口（探测到 .claude-plugin / .claude-plugin/marketplace.json / .claude-plugin/plugin.json / AGENTS.md / package.json / skills/deprecated），可直接与 Antigravity 工作流协同。",
     "highlightsZh": [
-      "社区增长强劲：总计 363,756 Stars，单日热度增量 +1,489 ★",
+      "社区增长强劲：总计 365,072 Stars，单日热度增量 +1,316 ★",
       "支持以「原生 Skill/Plugin」形态接入 Antigravity（适配度 98/100）",
       "提供清晰的快速上手文档与标准开源工程结构"
     ],
@@ -508,7 +507,7 @@
       ]
     },
     "firstSeenDate": "2026-12-31",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "pbakaus/impeccable",
@@ -886,17 +885,17 @@
     "url": "https://github.com/lymvista/DeskDive",
     "homepage": "https://deskdive.dev/",
     "avatarUrl": "https://avatars.githubusercontent.com/u/198450792?v=4",
-    "stars": 7487,
-    "starsDelta24h": 445,
-    "forks": 844,
-    "openIssues": 47,
+    "stars": 7620,
+    "starsDelta24h": 428,
+    "forks": 867,
+    "openIssues": 32,
     "language": "Rust",
     "license": "Apache-2.0",
     "createdAt": "2026-12-15T09:45:49Z",
-    "pushedAt": "2026-12-29T13:16:48Z",
+    "pushedAt": "2027-01-01T19:27:35Z",
     "track": "rising_newcomer",
     "category": "mcp_tooling",
-    "descriptionRaw": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+    "descriptionRaw": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
     "oneLineSummaryZh": "体积不足 25MB 的原生 Rust 跨平台桌面操控 MCP Server：小于 6ms 极速截屏，支持 Win/Mac/Linux",
     "painPointSolvedZh": "填补 Windows 与 Linux 平台缺乏高性能、低延迟开源桌面 Computer-Use MCP 服务的空白。",
     "architectureSummaryZh": "采用纯 Rust 调用各操作系统底层图形帧缓冲接口实现 <6ms 屏幕捕获，通过标准 stdio MCP 协议向编程智能体暴露屏幕视觉与键鼠动作，并支持人工随时一键接管。",
@@ -942,14 +941,12 @@
         "兼容 Windows PowerShell 与 macOS / Linux 环境。"
       ],
       "detectedFiles": [
-        "engine/dexter/pyproject.toml",
-        "engine/vlx/pyproject.toml",
         "skills/deskdive",
         "skills/deskdive/SKILL.md"
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "DeadInternetStudios/wet-pixels",
@@ -957,14 +954,14 @@
     "name": "wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
     "avatarUrl": "https://avatars.githubusercontent.com/u/132347856?v=4",
-    "stars": 4137,
-    "starsDelta24h": 2766,
-    "forks": 234,
+    "stars": 5425,
+    "starsDelta24h": 2192,
+    "forks": 275,
     "openIssues": 2,
     "language": "Python",
     "license": "MIT",
     "createdAt": "2026-12-30T17:21:59Z",
-    "pushedAt": "2026-12-31T23:45:06Z",
+    "pushedAt": "2027-01-01T20:13:41Z",
     "track": "rising_newcomer",
     "category": "coding_ai",
     "descriptionRaw": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
@@ -972,7 +969,7 @@
     "painPointSolvedZh": "解决 AI 编程助手在大型代码库中缺乏工程规范约束、重复踩坑以及复杂工作流难以标准化复用的痛点。",
     "architectureSummaryZh": "基于 Python 构建（MIT 协议），具备清晰的 Agent 生态集成接口（探测到 pyproject.toml / skills/pixel / skills/pixel/SKILL.md / skills/pixel/agents / skills/pixel/agents/openai.yaml / skills/pixel/scripts），可直接与 Antigravity 工作流协同。",
     "highlightsZh": [
-      "社区增长强劲：总计 4,137 Stars，单日热度增量 +2,766 ★",
+      "社区增长强劲：总计 5,425 Stars，单日热度增量 +2,192 ★",
       "支持以「原生 Skill/Plugin」形态接入 Antigravity（适配度 98/100）",
       "核心技术标签覆盖：2d-graphics、agent-skills、ai-agents、aseprite、claude-code"
     ],
@@ -1022,7 +1019,7 @@
       ]
     },
     "firstSeenDate": "2027-01-01",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "EL4CTEO/fast-anything",
@@ -1031,24 +1028,24 @@
     "url": "https://github.com/EL4CTEO/fast-anything",
     "homepage": "https://fastanything.com",
     "avatarUrl": "https://avatars.githubusercontent.com/u/215285446?v=4",
-    "stars": 8774,
-    "starsDelta24h": 105,
-    "forks": 703,
-    "openIssues": 5,
+    "stars": 8843,
+    "starsDelta24h": 106,
+    "forks": 711,
+    "openIssues": 7,
     "language": "Rust",
     "license": "Apache-2.0",
     "createdAt": "2026-11-21T14:40:27Z",
-    "pushedAt": "2026-12-31T18:20:41Z",
+    "pushedAt": "2027-01-01T21:17:24Z",
     "track": "trending_surge",
     "category": "mcp_tooling",
-    "descriptionRaw": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
-    "oneLineSummaryZh": "围绕「MCP 工具」场景的高热度开源项目（Rust）：Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
+    "descriptionRaw": "Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.",
+    "oneLineSummaryZh": "围绕「MCP 工具」场景的高热度开源项目（Rust）：Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.",
     "painPointSolvedZh": "消除 AI 智能体接入外部数据源与开发工具时的重复适配成本，基于统一 MCP 标准实现即插即用。",
     "architectureSummaryZh": "基于 Rust 构建（Apache-2.0 协议），具备清晰的 Agent 生态集成接口（探测到 .claude-plugin / .claude-plugin/icon.png / .claude-plugin/marketplace.json / .claude-plugin/plugin.json / .codex-plugin/plugin.json / .mcp.json），可直接与 Antigravity 工作流协同。",
     "highlightsZh": [
-      "社区增长强劲：总计 8,774 Stars，单日热度增量 +105 ★",
+      "社区增长强劲：总计 8,843 Stars，单日热度增量 +106 ★",
       "支持以「原生 Skill/Plugin」形态接入 Antigravity（适配度 98/100）",
-      "核心技术标签覆盖：agent-skills、ai-agents、benchmark、claude-code、claude-code-plugin"
+      "核心技术标签覆盖：agent-skills、ai-agents、benchmark、claude-code、cli"
     ],
     "targetUsersZh": "重度使用 Antigravity 等 AI 编程智能体的开发者、全栈工程师与效率工具构建者",
     "tags": [
@@ -1081,7 +1078,7 @@
       "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/EL4CTEO/fast-anything 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/fast-anything/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 原生 Antigravity 技能插件（含 plugin.json 与 skills/*/SKILL.md）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`fast-anything`](customization://fast-anything) 及启用说明。",
       "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/EL4CTEO/fast-anything，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/fast-anything/SKILL.md），以便仅在当前代码库生效并随 Git 共享。",
       "configFilename": "plugin.json",
-      "configSnippet": "{\n  \"name\": \"fast-anything\",\n  \"displayName\": \"fast-anything\",\n  \"version\": \"1.0.0\",\n  \"description\": \"Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.\",\n  \"repository\": \"https://github.com/EL4CTEO/fast-anything\",\n  \"suggestedPrompts\": [\n    \"使用 fast-anything 技能分析当前工作区并给出执行建议\",\n    \"按照 fast-anything 最佳实践检查当前代码改动\",\n    \"展示 fast-anything 插件支持的核心工作流\"\n  ]\n}",
+      "configSnippet": "{\n  \"name\": \"fast-anything\",\n  \"displayName\": \"fast-anything\",\n  \"version\": \"1.0.0\",\n  \"description\": \"Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.\",\n  \"repository\": \"https://github.com/EL4CTEO/fast-anything\",\n  \"suggestedPrompts\": [\n    \"使用 fast-anything 技能分析当前工作区并给出执行建议\",\n    \"按照 fast-anything 最佳实践检查当前代码改动\",\n    \"展示 fast-anything 插件支持的核心工作流\"\n  ]\n}",
       "setupNotesZh": [
         "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
         "兼容 Windows PowerShell 与 macOS / Linux 环境。"
@@ -1096,7 +1093,78 @@
       ]
     },
     "firstSeenDate": "2027-01-01",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
+  },
+  {
+    "id": "future-agi/omega",
+    "owner": "future-agi",
+    "name": "omega",
+    "url": "https://github.com/future-agi/omega",
+    "homepage": "https://futureagi.com",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/147392366?v=4",
+    "stars": 8637,
+    "starsDelta24h": 727,
+    "forks": 184,
+    "openIssues": 146,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "createdAt": "2026-12-10T07:24:56Z",
+    "pushedAt": "2027-01-02T02:52:54Z",
+    "track": "trending_surge",
+    "category": "agent",
+    "descriptionRaw": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "oneLineSummaryZh": "面向长周期自主演进智能体团队（Autonomous Agent Teams）的新一代开源编排框架",
+    "painPointSolvedZh": "解决多智能体在长时运行任务中容易出现目标漂移、上下文爆炸以及缺乏执行后自我反思优化机制的难题。",
+    "architectureSummaryZh": "基于 TypeScript 构建事件驱动的多 Agent 协作运行时，支持长短期分层记忆、工具执行轨迹自评估以及标准 MCP 服务生态双向接入。",
+    "highlightsZh": [
+      "Apache-2.0 宽松商用协议，20 天内突破 7,900+ Stars",
+      "内置执行轨迹评估与提示词自演进（Self-Improving）闭环",
+      "原生兼容 MCP 协议与主流编码 Agent 插件清单，既能调外部工具也能被编码助手调用"
+    ],
+    "targetUsersZh": "构建企业级长周期自动化智能体团队、后台值守流水线的 AI 应用架构师",
+    "tags": [
+      "agent-framework",
+      "ai-agents",
+      "autonomous-agents",
+      "mcp",
+      "TypeScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 98,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 19,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "native_plugin_skill",
+      "transportOrFormat": "plugin_json",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "纯 Markdown / JSON 配置（零额外运行时依赖）"
+      ],
+      "pluginSlug": "omega",
+      "whyInstall": "可作为 MCP 服务或开发技能引入 Antigravity，辅助快速脚手架搭建具备自评估能力的多智能体后端服务。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/future-agi/omega 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/omega/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 原生 Antigravity 技能插件（含 plugin.json 与 skills/*/SKILL.md）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`omega`](customization://omega) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/future-agi/omega，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/omega/SKILL.md），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "plugin.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"omega-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@future-agi/omega\",\n        \"mcp\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        ".claude-plugin",
+        ".claude-plugin/marketplace.json",
+        ".claude-plugin/plugin.json"
+      ]
+    },
+    "firstSeenDate": "2026-12-30",
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "anthropics/skills",
@@ -1172,9 +1240,9 @@
     "url": "https://github.com/PopostAI/popost",
     "homepage": "https://popost.ai",
     "avatarUrl": "https://avatars.githubusercontent.com/u/357261964?v=4",
-    "stars": 14096,
-    "starsDelta24h": 348,
-    "forks": 945,
+    "stars": 14382,
+    "starsDelta24h": 286,
+    "forks": 972,
     "openIssues": 4,
     "language": "TypeScript",
     "createdAt": "2026-11-19T07:20:33Z",
@@ -1236,7 +1304,7 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "wrong-nebula/sculta",
@@ -1314,14 +1382,14 @@
     "url": "https://github.com/context-dot-dev/blood-browser",
     "homepage": "https://bloodbrowser.context.dev",
     "avatarUrl": "https://avatars.githubusercontent.com/u/168444613?v=4",
-    "stars": 5969,
-    "starsDelta24h": 951,
-    "forks": 485,
-    "openIssues": 282,
+    "stars": 6424,
+    "starsDelta24h": 885,
+    "forks": 538,
+    "openIssues": 466,
     "language": "JavaScript",
     "license": "MIT",
     "createdAt": "2026-12-25T22:36:33Z",
-    "pushedAt": "2027-01-01T05:11:54Z",
+    "pushedAt": "2027-01-02T04:39:51Z",
     "track": "rising_newcomer",
     "category": "mcp_tooling",
     "descriptionRaw": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
@@ -1378,7 +1446,7 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "Bndrwe/bob",
@@ -1387,14 +1455,14 @@
     "url": "https://github.com/Bndrwe/bob",
     "homepage": "https://github.com/bndrwe/bob/releases/latest",
     "avatarUrl": "https://avatars.githubusercontent.com/u/208378793?v=4",
-    "stars": 5450,
-    "starsDelta24h": 408,
-    "forks": 524,
-    "openIssues": 106,
+    "stars": 5748,
+    "starsDelta24h": 401,
+    "forks": 556,
+    "openIssues": 86,
     "language": "Python",
     "license": "MIT",
     "createdAt": "2026-12-18T20:56:48Z",
-    "pushedAt": "2026-12-30T16:42:03Z",
+    "pushedAt": "2027-01-02T02:27:42Z",
     "track": "rising_newcomer",
     "category": "mcp_tooling",
     "descriptionRaw": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
@@ -1448,78 +1516,7 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
-  },
-  {
-    "id": "future-agi/omega",
-    "owner": "future-agi",
-    "name": "omega",
-    "url": "https://github.com/future-agi/omega",
-    "homepage": "https://futureagi.com",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/147392366?v=4",
-    "stars": 7910,
-    "starsDelta24h": 392,
-    "forks": 174,
-    "openIssues": 136,
-    "language": "TypeScript",
-    "license": "Apache-2.0",
-    "createdAt": "2026-12-10T07:24:56Z",
-    "pushedAt": "2026-12-30T11:21:07Z",
-    "track": "rising_newcomer",
-    "category": "agent",
-    "descriptionRaw": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "oneLineSummaryZh": "面向长周期自主演进智能体团队（Autonomous Agent Teams）的新一代开源编排框架",
-    "painPointSolvedZh": "解决多智能体在长时运行任务中容易出现目标漂移、上下文爆炸以及缺乏执行后自我反思优化机制的难题。",
-    "architectureSummaryZh": "基于 TypeScript 构建事件驱动的多 Agent 协作运行时，支持长短期分层记忆、工具执行轨迹自评估以及标准 MCP 服务生态双向接入。",
-    "highlightsZh": [
-      "Apache-2.0 宽松商用协议，20 天内突破 7,900+ Stars",
-      "内置执行轨迹评估与提示词自演进（Self-Improving）闭环",
-      "原生兼容 MCP 协议与主流编码 Agent 插件清单，既能调外部工具也能被编码助手调用"
-    ],
-    "targetUsersZh": "构建企业级长周期自动化智能体团队、后台值守流水线的 AI 应用架构师",
-    "tags": [
-      "agent-framework",
-      "ai-agents",
-      "autonomous-agents",
-      "mcp",
-      "TypeScript"
-    ],
-    "antigravity": {
-      "isRecommended": true,
-      "fitScore": 95,
-      "scoreBreakdown": {
-        "readiness": 35,
-        "capabilityGain": 29,
-        "contextEfficiency": 16,
-        "healthAndSecurity": 15
-      },
-      "integrationType": "mcp_server",
-      "transportOrFormat": "stdio",
-      "contextOverhead": "medium",
-      "windowsCompatible": true,
-      "requiresApiKey": false,
-      "requiredEnvVars": [],
-      "prerequisites": [
-        "Node.js 18+ (支持 npx 免全局安装)"
-      ],
-      "pluginSlug": "omega",
-      "whyInstall": "可作为 MCP 服务或开发技能引入 Antigravity，辅助快速脚手架搭建具备自评估能力的多智能体后端服务。",
-      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/future-agi/omega 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/omega/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`omega`](customization://omega) 及启用说明。",
-      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/future-agi/omega，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/omega/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
-      "configFilename": "mcp_config.json",
-      "configSnippet": "{\n  \"mcpServers\": {\n    \"omega-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"@future-agi/omega\",\n        \"mcp\"\n      ]\n    }\n  }\n}",
-      "setupNotesZh": [
-        "建议封装至 ~/.gemini/config/plugins/omega/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
-        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
-        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
-      ],
-      "detectedFiles": [
-        ".claude-plugin/plugin.json",
-        "package.json"
-      ]
-    },
-    "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2026-12-30"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "l0ng-ai/openidea",
@@ -1528,14 +1525,14 @@
     "url": "https://github.com/l0ng-ai/openidea",
     "homepage": "https://openidea.sh",
     "avatarUrl": "https://avatars.githubusercontent.com/u/24760907?v=4",
-    "stars": 18359,
-    "starsDelta24h": 220,
-    "forks": 1848,
-    "openIssues": 681,
+    "stars": 18438,
+    "starsDelta24h": 221,
+    "forks": 1860,
+    "openIssues": 651,
     "language": "TypeScript",
     "license": "Apache-2.0",
     "createdAt": "2026-10-21T12:23:14Z",
-    "pushedAt": "2027-01-01T03:28:17Z",
+    "pushedAt": "2027-01-02T04:43:05Z",
     "track": "trending_surge",
     "category": "coding_ai",
     "descriptionRaw": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
@@ -1593,7 +1590,7 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "cursor/plugins",
@@ -1670,14 +1667,14 @@
     "url": "https://github.com/gary23w/f-ck_data_brokers",
     "homepage": "https://databrokers.dev",
     "avatarUrl": "https://avatars.githubusercontent.com/u/61893883?v=4",
-    "stars": 14817,
-    "starsDelta24h": 178,
-    "forks": 1032,
-    "openIssues": 12,
+    "stars": 15040,
+    "starsDelta24h": 223,
+    "forks": 1049,
+    "openIssues": 10,
     "language": "Python",
     "license": "MIT",
     "createdAt": "2026-11-26T17:53:07Z",
-    "pushedAt": "2026-12-31T16:39:54Z",
+    "pushedAt": "2027-01-02T03:29:55Z",
     "track": "trending_surge",
     "category": "infra",
     "descriptionRaw": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
@@ -1727,11 +1724,12 @@
         "兼容 Windows PowerShell 与 macOS / Linux 环境。"
       ],
       "detectedFiles": [
-        "pyproject.toml"
+        "pyproject.toml",
+        "web/package.json"
       ]
     },
     "firstSeenDate": "2026-12-31",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "LiteLoaderCC/LiteloaderCC",
@@ -1801,6 +1799,77 @@
     },
     "firstSeenDate": "2027-01-01",
     "lastUpdatedDate": "2027-01-01"
+  },
+  {
+    "id": "unslothai/unsloth",
+    "owner": "unslothai",
+    "name": "unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "homepage": "https://unsloth.ai",
+    "avatarUrl": "https://github.com/unslothai.png?size=120",
+    "stars": 86660,
+    "starsDelta24h": 200,
+    "forks": 8137,
+    "openIssues": 1203,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "createdAt": "2023-11-29T16:50:09Z",
+    "pushedAt": "2027-01-02T04:40:15Z",
+    "track": "trending_surge",
+    "category": "multimodal",
+    "descriptionRaw": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "oneLineSummaryZh": "围绕「多模态」场景的高热度开源项目（Python）：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "painPointSolvedZh": "打通语音、视觉与文本跨模态实时理解与生成链路，降低本地与生产环境部署多模态模型的复杂度。",
+    "architectureSummaryZh": "基于 Python 构建（Apache-2.0 协议），具备清晰的 Agent 生态集成接口（探测到 docker/jupyter/unsloth_labext/package.json / pyproject.toml），可直接与 Antigravity 工作流协同。",
+    "highlightsZh": [
+      "社区增长强劲：总计 86,660 Stars，单日热度增量 +200 ★",
+      "支持以「MCP Server」形态接入 Antigravity（适配度 95/100）",
+      "核心技术标签覆盖：agent、ai、chatgpt、deepseek、fine-tuning"
+    ],
+    "targetUsersZh": "重度使用 Antigravity 等 AI 编程智能体的开发者、全栈工程师与效率工具构建者",
+    "tags": [
+      "agent",
+      "ai",
+      "chatgpt",
+      "deepseek",
+      "Python"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 95,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Python 3.10+ / uv (推荐使用 uvx 启动)"
+      ],
+      "pluginSlug": "unsloth",
+      "whyInstall": "为 Antigravity 直接扩展 unsloth 外部工具调用能力，基于标准 MCP 协议通信，无需手写胶水脚本即可在对话中驱动外部数据或服务。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/unslothai/unsloth 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/unsloth/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`unsloth`](customization://unsloth) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/unslothai/unsloth，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/unsloth/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"unsloth-mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\n        \"unsloth\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/unsloth/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "docker/jupyter/unsloth_labext/package.json",
+        "pyproject.toml"
+      ]
+    },
+    "firstSeenDate": "2027-01-02",
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "repomix/repomix",
@@ -1878,14 +1947,14 @@
     "url": "https://github.com/microsoft/FreeHand",
     "homepage": "https://microsoft.github.io/FreeHand/",
     "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
-    "stars": 15551,
-    "starsDelta24h": 187,
-    "forks": 1353,
-    "openIssues": 706,
+    "stars": 15651,
+    "starsDelta24h": 188,
+    "forks": 1365,
+    "openIssues": 664,
     "language": "Python",
     "license": "MIT",
     "createdAt": "2026-11-17T09:07:41Z",
-    "pushedAt": "2027-01-01T04:25:56Z",
+    "pushedAt": "2027-01-02T03:39:56Z",
     "track": "trending_surge",
     "category": "agent",
     "descriptionRaw": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
@@ -1940,7 +2009,7 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "firecrawl/firecrawl",
@@ -1949,14 +2018,14 @@
     "url": "https://github.com/firecrawl/firecrawl",
     "homepage": "https://firecrawl.dev",
     "avatarUrl": "https://github.com/firecrawl.png?size=120",
-    "stars": 227518,
-    "starsDelta24h": 1189,
-    "forks": 11864,
-    "openIssues": 1300,
+    "stars": 228505,
+    "starsDelta24h": 987,
+    "forks": 11929,
+    "openIssues": 1338,
     "language": "TypeScript",
     "license": "AGPL-3.0",
     "createdAt": "2024-04-15T21:02:29Z",
-    "pushedAt": "2026-12-31T20:42:32Z",
+    "pushedAt": "2027-01-02T01:28:41Z",
     "track": "trending_surge",
     "category": "agent",
     "descriptionRaw": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
@@ -1964,7 +2033,7 @@
     "painPointSolvedZh": "解决传统单轮大模型无法自主规划多步任务、缺乏持久化状态记忆与跨工具协同闭环的问题。",
     "architectureSummaryZh": "基于 TypeScript 构建（AGPL-3.0 协议），具备清晰的 Agent 生态集成接口（探测到 AGENTS.md / CLAUDE.md / apps/api/native/package.json / apps/api/package.json），可直接与 Antigravity 工作流协同。",
     "highlightsZh": [
-      "社区增长强劲：总计 227,518 Stars，单日热度增量 +1,189 ★",
+      "社区增长强劲：总计 228,505 Stars，单日热度增量 +987 ★",
       "支持以「跨生态插件迁移」形态接入 Antigravity（适配度 93/100）",
       "核心技术标签覆盖：ai、ai-agents、ai-crawler、ai-scraping、ai-search"
     ],
@@ -2012,7 +2081,7 @@
       ]
     },
     "firstSeenDate": "2026-12-31",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "bytedance/deer-flow",
@@ -2095,10 +2164,10 @@
     "url": "https://github.com/KeygraphHQ/shannon",
     "homepage": "https://keygraph.io/",
     "avatarUrl": "https://github.com/KeygraphHQ.png?size=120",
-    "stars": 56079,
-    "starsDelta24h": 207,
-    "forks": 6621,
-    "openIssues": 32,
+    "stars": 56532,
+    "starsDelta24h": 453,
+    "forks": 6658,
+    "openIssues": 33,
     "language": "TypeScript",
     "license": "AGPL-3.0",
     "createdAt": "2025-09-27T01:51:47Z",
@@ -2110,7 +2179,7 @@
     "painPointSolvedZh": "针对复杂非结构化文档解析失真、长上下文检索召回率低与幻觉难以溯源的核心难题提供开箱方案。",
     "architectureSummaryZh": "基于 TypeScript 构建（AGPL-3.0 协议），具备清晰的 Agent 生态集成接口（探测到 .claude-plugin / .claude-plugin/marketplace.json / .claude / .claude/commands / .claude/commands/debug.md / .claude/commands/pr.md），可直接与 Antigravity 工作流协同。",
     "highlightsZh": [
-      "社区增长强劲：总计 56,079 Stars，单日热度增量 +207 ★",
+      "社区增长强劲：总计 56,532 Stars，单日热度增量 +453 ★",
       "支持以「跨生态插件迁移」形态接入 Antigravity（适配度 93/100）",
       "核心技术标签覆盖：ai-penetration-testing、ai-security、api-security、appsec、ci-cd"
     ],
@@ -2160,7 +2229,7 @@
       ]
     },
     "firstSeenDate": "2027-01-01",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "walidboulanouar/freefall",
@@ -2169,15 +2238,15 @@
     "url": "https://github.com/walidboulanouar/freefall",
     "homepage": "https://freefall.run",
     "avatarUrl": "https://avatars.githubusercontent.com/u/72222865?v=4",
-    "stars": 48369,
-    "starsDelta24h": 2809,
-    "forks": 7874,
-    "openIssues": 1929,
+    "stars": 48827,
+    "starsDelta24h": 2683,
+    "forks": 7924,
+    "openIssues": 1945,
     "language": "Python",
     "license": "MIT",
     "createdAt": "2026-12-15T00:03:35Z",
     "pushedAt": "2026-12-30T17:25:09Z",
-    "track": "trending_surge",
+    "track": "rising_newcomer",
     "category": "multimodal",
     "descriptionRaw": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "oneLineSummaryZh": "OpenAI Skydive 头号开源替代品：支持任意大模型驱动的 macOS 实时语音+屏幕点击智能体",
@@ -2231,7 +2300,83 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
+  },
+  {
+    "id": "NVIDIA/SkillEvaluator",
+    "owner": "NVIDIA",
+    "name": "SkillEvaluator",
+    "url": "https://github.com/NVIDIA/SkillEvaluator",
+    "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+    "avatarUrl": "https://github.com/NVIDIA.png?size=120",
+    "stars": 5994,
+    "starsDelta24h": 177,
+    "forks": 528,
+    "openIssues": 42,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "createdAt": "2026-06-24T02:32:26Z",
+    "pushedAt": "2027-01-02T04:22:04Z",
+    "track": "trending_surge",
+    "category": "coding_ai",
+    "descriptionRaw": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "oneLineSummaryZh": "围绕「AI 编程」场景的高热度开源项目（Python）：Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "painPointSolvedZh": "解决 AI 编程助手在大型代码库中缺乏工程规范约束、重复踩坑以及复杂工作流难以标准化复用的痛点。",
+    "architectureSummaryZh": "基于 Python 构建（Apache-2.0 协议），具备清晰的 Agent 生态集成接口（探测到 docs/AGENTS.md / examples/receivables-aging/SKILL.md / examples/revenue-retention/SKILL.md / examples/shared-answer-key/SKILL.md），可直接与 Antigravity 工作流协同。",
+    "highlightsZh": [
+      "社区增长强劲：总计 5,994 Stars，单日热度增量 +177 ★",
+      "支持以「跨生态插件迁移」形态接入 Antigravity（适配度 91/100）",
+      "核心技术标签覆盖：agent-evaluation、agent-plugins、agent-security、agent-skills、agentic-ai"
+    ],
+    "limitationsOrNotesZh": "需自行准备 NVIDIA_API_KEY 密钥方可完整调用外部服务。",
+    "targetUsersZh": "重度使用 Antigravity 等 AI 编程智能体的开发者、全栈工程师与效率工具构建者",
+    "tags": [
+      "agent-evaluation",
+      "agent-plugins",
+      "agent-security",
+      "agent-skills",
+      "Python"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 91,
+      "scoreBreakdown": {
+        "readiness": 33,
+        "capabilityGain": 24,
+        "contextEfficiency": 19,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "cross_agent_migrated",
+      "transportOrFormat": "skill_md",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": true,
+      "requiredEnvVars": [
+        "NVIDIA_API_KEY"
+      ],
+      "prerequisites": [
+        "纯 Markdown / JSON 配置（零额外运行时依赖）",
+        "需准备环境变量: NVIDIA_API_KEY"
+      ],
+      "pluginSlug": "skillevaluator",
+      "whyInstall": "社区高口碑 Agent 技能/规则库，目录结构清晰，可无损转换为 Antigravity 本地插件包，一键解锁成熟提示词工程与领域约束。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/NVIDIA/SkillEvaluator 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/skillevaluator/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 Antigravity 迁移插件（自动将其中的 Claude Code / Cursor 技能与规则转换为符合 Antigravity 规范的 skills/*/SKILL.md 或 rules/AGENTS.md）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范（将 NVIDIA_API_KEY 声明到 variables 数组中供我在插件页填写）；\n3. 安装校验完成后，返回插件管理链接 [`skillevaluator`](customization://skillevaluator) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/NVIDIA/SkillEvaluator，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/skillevaluator/SKILL.md），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "plugin.json",
+      "configSnippet": "{\n  \"name\": \"skillevaluator\",\n  \"displayName\": \"SkillEvaluator\",\n  \"version\": \"1.0.0\",\n  \"description\": \"Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semanti\",\n  \"repository\": \"https://github.com/NVIDIA/SkillEvaluator\",\n  \"suggestedPrompts\": [\n    \"使用 SkillEvaluator 技能分析当前工作区并给出执行建议\",\n    \"按照 SkillEvaluator 最佳实践检查当前代码改动\",\n    \"展示 SkillEvaluator 插件支持的核心工作流\"\n  ]\n}",
+      "setupNotesZh": [
+        "由于声明了模板变量 (NVIDIA_API_KEY)，插件首次创建后默认处于关闭状态，请在 customization://skillevaluator 页面填入密钥后开启。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "docs/AGENTS.md",
+        "examples/receivables-aging/SKILL.md",
+        "examples/revenue-retention/SKILL.md",
+        "examples/shared-answer-key/SKILL.md"
+      ]
+    },
+    "firstSeenDate": "2027-01-02",
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "NousResearch/hermes-agent",
@@ -2378,14 +2523,14 @@
     "url": "https://github.com/hatchet-dev/hatchet",
     "homepage": "https://hatchet.run",
     "avatarUrl": "https://github.com/hatchet-dev.png?size=120",
-    "stars": 8820,
-    "starsDelta24h": 35,
-    "forks": 601,
+    "stars": 9199,
+    "starsDelta24h": 379,
+    "forks": 624,
     "openIssues": 62,
     "language": "Go",
     "license": "MIT",
     "createdAt": "2023-12-15T17:50:29Z",
-    "pushedAt": "2026-12-31T23:09:59Z",
+    "pushedAt": "2027-01-02T00:01:42Z",
     "track": "trending_surge",
     "category": "coding_ai",
     "descriptionRaw": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
@@ -2393,7 +2538,7 @@
     "painPointSolvedZh": "解决 AI 编程助手在大型代码库中缺乏工程规范约束、重复踩坑以及复杂工作流难以标准化复用的痛点。",
     "architectureSummaryZh": "基于 Go 构建（MIT 协议），具备清晰的 Agent 生态集成接口（探测到 .claude / .claude/skills / .claude/skills/build-tui-view / .claude/skills/build-tui-view/SKILL.md / .claude/skills/sdk-reference-docs / .claude/skills/sdk-reference-docs/SKILL.md），可直接与 Antigravity 工作流协同。",
     "highlightsZh": [
-      "社区增长强劲：总计 8,820 Stars，单日热度增量 +35 ★",
+      "社区增长强劲：总计 9,199 Stars，单日热度增量 +379 ★",
       "支持以「跨生态插件迁移」形态接入 Antigravity（适配度 90/100）",
       "核心技术标签覆盖：concurrency、dag、distributed、distributed-systems、durable-execution"
     ],
@@ -2443,7 +2588,75 @@
       ]
     },
     "firstSeenDate": "2027-01-01",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
+  },
+  {
+    "id": "DavidHDev/react-bits",
+    "owner": "DavidHDev",
+    "name": "react-bits",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "homepage": "https://reactbits.dev",
+    "avatarUrl": "https://github.com/DavidHDev.png?size=120",
+    "stars": 56841,
+    "starsDelta24h": 397,
+    "forks": 2968,
+    "openIssues": 10,
+    "language": "JavaScript",
+    "createdAt": "2024-08-06T06:54:54Z",
+    "pushedAt": "2027-01-01T07:48:31Z",
+    "track": "trending_surge",
+    "category": "agent",
+    "descriptionRaw": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "oneLineSummaryZh": "围绕「Agent」场景的高热度开源项目（JavaScript）：The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "painPointSolvedZh": "解决传统单轮大模型无法自主规划多步任务、缺乏持久化状态记忆与跨工具协同闭环的问题。",
+    "architectureSummaryZh": "基于 JavaScript 构建，具备清晰的 Agent 生态集成接口（探测到 package.json），可直接与 Antigravity 工作流协同。",
+    "highlightsZh": [
+      "社区增长强劲：总计 56,841 Stars，单日热度增量 +397 ★",
+      "支持以「Agent CLI」形态接入 Antigravity（适配度 90/100）",
+      "核心技术标签覆盖：3d、animations、component-library、components、components-library"
+    ],
+    "targetUsersZh": "重度使用 Antigravity 等 AI 编程智能体的开发者、全栈工程师与效率工具构建者",
+    "tags": [
+      "3d",
+      "animations",
+      "component-library",
+      "components",
+      "JavaScript"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 90,
+      "scoreBreakdown": {
+        "readiness": 35,
+        "capabilityGain": 24,
+        "contextEfficiency": 19,
+        "healthAndSecurity": 12
+      },
+      "integrationType": "agent_cli",
+      "transportOrFormat": "cli",
+      "contextOverhead": "low",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Node.js 18+ (支持 npx 免全局安装)"
+      ],
+      "pluginSlug": "react-bits",
+      "whyInstall": "面向 AI 编程智能体优化的命令行工具，安装后可显著提升 Antigravity 在终端执行复杂上下文提取、自动化验证或外部交互时的效率。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/DavidHDev/react-bits 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/react-bits/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 Antigravity CLI 辅助技能插件（指导检查/安装该 CLI 并编写对应的 skills/react-bits/SKILL.md 调用手册）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`react-bits`](customization://react-bits) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/DavidHDev/react-bits，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/react-bits/SKILL.md），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "plugin.json",
+      "configSnippet": "{\n  \"name\": \"react-bits\",\n  \"displayName\": \"react-bits\",\n  \"version\": \"1.0.0\",\n  \"description\": \"The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and\",\n  \"repository\": \"https://github.com/DavidHDev/react-bits\",\n  \"suggestedPrompts\": [\n    \"使用 react-bits 技能分析当前工作区并给出执行建议\",\n    \"按照 react-bits 最佳实践检查当前代码改动\",\n    \"展示 react-bits 插件支持的核心工作流\"\n  ]\n}",
+      "setupNotesZh": [
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "package.json"
+      ]
+    },
+    "firstSeenDate": "2027-01-02",
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "yetone/alma",
@@ -2452,15 +2665,15 @@
     "url": "https://github.com/yetone/alma",
     "homepage": "https://alma.now",
     "avatarUrl": "https://avatars.githubusercontent.com/u/1206493?v=4",
-    "stars": 8499,
-    "starsDelta24h": 1102,
-    "forks": 1376,
-    "openIssues": 1333,
+    "stars": 8625,
+    "starsDelta24h": 992,
+    "forks": 1405,
+    "openIssues": 1400,
     "language": "Go",
     "license": "MIT",
     "createdAt": "2026-12-24T12:09:19Z",
-    "pushedAt": "2027-01-01T00:17:38Z",
-    "track": "rising_newcomer",
+    "pushedAt": "2027-01-02T04:32:53Z",
+    "track": "trending_surge",
     "category": "agent",
     "descriptionRaw": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
     "oneLineSummaryZh": "全平台 AI Agent 运行底座与图形化调度客户端，支持桌面与移动端统一编排多智能体",
@@ -2510,7 +2723,7 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "erkamyaman/rust-anything",
@@ -2519,14 +2732,14 @@
     "url": "https://github.com/erkamyaman/rust-anything",
     "homepage": "https://rustanything.ai",
     "avatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
-    "stars": 19028,
-    "starsDelta24h": 228,
-    "forks": 1606,
-    "openIssues": 23,
+    "stars": 19145,
+    "starsDelta24h": 230,
+    "forks": 1617,
+    "openIssues": 11,
     "language": "Rust",
     "license": "MIT",
     "createdAt": "2026-11-16T12:10:36Z",
-    "pushedAt": "2026-12-31T23:17:38Z",
+    "pushedAt": "2027-01-01T21:44:40Z",
     "track": "trending_surge",
     "category": "coding_ai",
     "descriptionRaw": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
@@ -2584,7 +2797,77 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
+  },
+  {
+    "id": "t8y2/motty",
+    "owner": "t8y2",
+    "name": "motty",
+    "url": "https://github.com/t8y2/motty",
+    "homepage": "https://motty.page",
+    "avatarUrl": "https://github.com/t8y2.png?size=120",
+    "stars": 7028,
+    "starsDelta24h": 124,
+    "forks": 636,
+    "openIssues": 701,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "createdAt": "2026-10-22T09:56:24Z",
+    "pushedAt": "2027-01-02T04:19:44Z",
+    "track": "trending_surge",
+    "category": "mcp_tooling",
+    "descriptionRaw": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "oneLineSummaryZh": "围绕「MCP 工具」场景的高热度开源项目（Go）：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "painPointSolvedZh": "消除 AI 智能体接入外部数据源与开发工具时的重复适配成本，基于统一 MCP 标准实现即插即用。",
+    "architectureSummaryZh": "基于 Go 构建（Apache-2.0 协议），具备清晰的 Agent 生态集成接口（探测到 README.md），可直接与 Antigravity 工作流协同。",
+    "highlightsZh": [
+      "社区增长强劲：总计 7,028 Stars，单日热度增量 +124 ★",
+      "支持以「MCP Server」形态接入 Antigravity（适配度 87/100）",
+      "核心技术标签覆盖：ai-assistant、docker、golang、homelab、nas"
+    ],
+    "targetUsersZh": "重度使用 Antigravity 等 AI 编程智能体的开发者、全栈工程师与效率工具构建者",
+    "tags": [
+      "ai-assistant",
+      "docker",
+      "golang",
+      "homelab",
+      "Go"
+    ],
+    "antigravity": {
+      "isRecommended": true,
+      "fitScore": 87,
+      "scoreBreakdown": {
+        "readiness": 27,
+        "capabilityGain": 29,
+        "contextEfficiency": 16,
+        "healthAndSecurity": 15
+      },
+      "integrationType": "mcp_server",
+      "transportOrFormat": "stdio",
+      "contextOverhead": "medium",
+      "windowsCompatible": true,
+      "requiresApiKey": false,
+      "requiredEnvVars": [],
+      "prerequisites": [
+        "Go 运行环境或官方 Release 二进制"
+      ],
+      "pluginSlug": "motty",
+      "whyInstall": "为 Antigravity 直接扩展 motty 外部工具调用能力，基于标准 MCP 协议通信，无需手写胶水脚本即可在对话中驱动外部数据或服务。",
+      "installPrompt": "请帮我将 GitHub 开源项目 https://github.com/t8y2/motty 封装并安装为我的全局 Antigravity 插件，目标目录为 ~/.gemini/config/plugins/motty/。具体要求：\n1. 读取该仓库的 README 与配置文件，将其封装为 MCP Server 服务插件（含 plugin.json 与 mcp_config.json）；\n2. 严格遵守 Antigravity plugin.json 与 mcp_config.json 字段规范；\n3. 安装校验完成后，返回插件管理链接 [`motty`](customization://motty) 及启用说明。",
+      "workspaceInstallPrompt": "请参考 GitHub 项目 https://github.com/t8y2/motty，将其核心能力集成到当前工作区的 .agents/ 目录中（例如创建 .agents/skills/motty/SKILL.md 并给出工作区 MCP 配置指引），以便仅在当前代码库生效并随 Git 共享。",
+      "configFilename": "mcp_config.json",
+      "configSnippet": "{\n  \"mcpServers\": {\n    \"motty-mcp\": {\n      \"command\": \"npx\",\n      \"args\": [\n        \"-y\",\n        \"t8y2/motty\"\n      ]\n    }\n  }\n}",
+      "setupNotesZh": [
+        "建议封装至 ~/.gemini/config/plugins/motty/mcp_config.json，可通过插件开关一键启停，避免长期占用工具列表。",
+        "无需配置第三方 API Key，落盘后下一轮对话即可被 Antigravity 自动发现并按需调用。",
+        "兼容 Windows PowerShell 与 macOS / Linux 环境。"
+      ],
+      "detectedFiles": [
+        "README.md"
+      ]
+    },
+    "firstSeenDate": "2027-01-02",
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "51bodila/all-uncensored-ai",
@@ -2666,11 +2949,11 @@
     "avatarUrl": "https://avatars.githubusercontent.com/u/342439292?v=4",
     "stars": 10368,
     "starsDelta24h": 124,
-    "forks": 1053,
+    "forks": 1052,
     "openIssues": 100,
     "language": "JavaScript",
     "createdAt": "2026-10-29T02:43:14Z",
-    "pushedAt": "2026-12-31T13:20:07Z",
+    "pushedAt": "2027-01-01T07:08:28Z",
     "track": "trending_surge",
     "category": "agent",
     "descriptionRaw": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
@@ -2724,7 +3007,7 @@
       ]
     },
     "firstSeenDate": "2026-12-30",
-    "lastUpdatedDate": "2027-01-01"
+    "lastUpdatedDate": "2027-01-02"
   },
   {
     "id": "shinyobjectz/raea",
